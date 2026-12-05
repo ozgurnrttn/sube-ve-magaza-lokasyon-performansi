@@ -1,0 +1,3810 @@
+{
+ "olculemez": [
+  {
+   "metrik": "Parasal ciro",
+   "formul": "Σ (satilan birim × birim fiyat)",
+   "gereken": "urun veya islem duzeyinde fiyat / tutar alani",
+   "not": "Veri setinde para birimi iceren tek bir alan yok; 'sales' miktardir."
+  },
+  {
+   "metrik": "Ortalama sepet tutari",
+   "formul": "Parasal ciro ÷ islem sayisi",
+   "gereken": "ayni fiyat alani",
+   "not": "Yerine islem basina BIRIM hesaplanir; ikisi ayni sey degildir."
+  },
+  {
+   "metrik": "Ziyaretci basina donusum",
+   "formul": "Islem sayisi ÷ magazaya giren ziyaretci",
+   "gereken": "kapi sayaci, kamera veya Wi-Fi tabanli trafik olcumu",
+   "not": "transactions alani ziyaretciyi degil, satin alan musteriyi sayar."
+  },
+  {
+   "metrik": "Metrekare basina satis",
+   "formul": "Satis ÷ satis alani (m²)",
+   "gereken": "magaza alani alani",
+   "not": "stores.csv'de alan bilgisi yok."
+  },
+  {
+   "metrik": "Personel verimliligi",
+   "formul": "Satis ÷ calisan-saat",
+   "gereken": "vardiya / bordro kayitlari",
+   "not": "Operasyon verisi bu veri setinde yok."
+  }
+ ],
+ "olculebilir": [
+  {
+   "metrik": "Satis hacmi",
+   "formul": "Σ birim (adet veya kg)",
+   "birim": "birim"
+  },
+  {
+   "metrik": "Islem sayisi",
+   "formul": "Σ transactions",
+   "birim": "islem"
+  },
+  {
+   "metrik": "Islem basina birim",
+   "formul": "Σ birim ÷ Σ islem",
+   "birim": "birim/islem"
+  },
+  {
+   "metrik": "Gunluk ortalama islem",
+   "formul": "Σ islem ÷ acik gun sayisi",
+   "birim": "islem/gun"
+  },
+  {
+   "metrik": "Gunluk ortalama hacim",
+   "formul": "Σ birim ÷ acik gun sayisi",
+   "birim": "birim/gun"
+  },
+  {
+   "metrik": "Acik gun orani",
+   "formul": "Acik gun ÷ (acilis sonrasi takvim gunu)",
+   "birim": "%"
+  },
+  {
+   "metrik": "Kategori genisligi",
+   "formul": "Gunde satis goren kategori ÷ 33",
+   "birim": "%"
+  },
+  {
+   "metrik": "Promosyon yogunlugu",
+   "formul": "Σ onpromotion ÷ acik gun",
+   "birim": "urun/gun"
+  },
+  {
+   "metrik": "Hafta sonu endeksi",
+   "formul": "Cmt-Paz ort. ÷ Pzt-Cum ort. × 100",
+   "birim": "endeks"
+  },
+  {
+   "metrik": "Tatil endeksi",
+   "formul": "Tatil gunu ort. ÷ tatil disi ort. × 100",
+   "birim": "endeks"
+  },
+  {
+   "metrik": "Kume endeksi",
+   "formul": "Sube degeri ÷ kume medyani × 100",
+   "birim": "endeks"
+  },
+  {
+   "metrik": "Yillik buyume",
+   "formul": "Son 12 ay ÷ onceki 12 ay − 1",
+   "birim": "%"
+  }
+ ],
+ "genel": {
+  "sube": 54,
+  "sehir": 22,
+  "eyalet": 16,
+  "kategori": 33,
+  "ilk": "2013-01-01",
+  "son": "2017-08-15",
+  "acik_sube_gun": 83606,
+  "toplam_birim": 1073644952.2030685,
+  "toplam_islem": 141478945.0,
+  "birim_islem": 7.59,
+  "gunluk_islem_ort": 1695.0,
+  "kategori_genislik": 74.7
+ },
+ "kapanis_donemi": [
+  {
+   "sube": 18,
+   "bas": "2016-08-15",
+   "son": "2016-12-02",
+   "gun": 110
+  },
+  {
+   "sube": 24,
+   "bas": "2014-04-14",
+   "son": "2014-07-23",
+   "gun": 101
+  },
+  {
+   "sube": 25,
+   "bas": "2016-08-22",
+   "son": "2016-10-26",
+   "gun": 66
+  },
+  {
+   "sube": 12,
+   "bas": "2015-03-30",
+   "son": "2015-05-28",
+   "gun": 60
+  },
+  {
+   "sube": 14,
+   "bas": "2014-08-04",
+   "son": "2014-09-10",
+   "gun": 38
+  },
+  {
+   "sube": 30,
+   "bas": "2013-07-08",
+   "son": "2013-07-30",
+   "gun": 23
+  }
+ ],
+ "kapali_ozet": {
+  "toplam": 601,
+  "ocak1": 196,
+  "ocak1_disi": 405,
+  "bes_gun_ustu_blok": 6,
+  "blok_sube": 6
+ },
+ "sube": [
+  {
+   "sube": 1,
+   "acik_gun": 672.0,
+   "birim": 7089872.66,
+   "islem": 1014471.0,
+   "islem_gun": 670.0,
+   "gun_birim": 10550.41,
+   "kategori": 87.76,
+   "promo": 167.08,
+   "gun_islem": 1514.14,
+   "birim_islem": 6.99,
+   "hafta_sonu": 52.74,
+   "tatil_endeks": 89.45,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "D",
+   "cluster": 13.0,
+   "acik_oran": 99.7,
+   "pay": 1.3,
+   "kume_endeks": 90.83,
+   "kume_n": 4.0
+  },
+  {
+   "sube": 2,
+   "acik_gun": 672.0,
+   "birim": 10812486.14,
+   "islem": 1280422.0,
+   "islem_gun": 670.0,
+   "gun_birim": 16090.01,
+   "kategori": 89.83,
+   "promo": 190.52,
+   "gun_islem": 1911.08,
+   "birim_islem": 8.44,
+   "hafta_sonu": 108.17,
+   "tatil_endeks": 113.22,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "D",
+   "cluster": 13.0,
+   "acik_oran": 99.7,
+   "pay": 1.98,
+   "kume_endeks": 114.64,
+   "kume_n": 4.0
+  },
+  {
+   "sube": 3,
+   "acik_gun": 672.0,
+   "birim": 25541005.35,
+   "islem": 2168465.0,
+   "islem_gun": 669.0,
+   "gun_birim": 38007.45,
+   "kategori": 94.15,
+   "promo": 214.6,
+   "gun_islem": 3241.35,
+   "birim_islem": 11.78,
+   "hafta_sonu": 118.24,
+   "tatil_endeks": 112.61,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "D",
+   "cluster": 8.0,
+   "acik_oran": 99.7,
+   "pay": 4.67,
+   "kume_endeks": 118.24,
+   "kume_n": 3.0
+  },
+  {
+   "sube": 4,
+   "acik_gun": 672.0,
+   "birim": 9272392.07,
+   "islem": 982786.0,
+   "islem_gun": 669.0,
+   "gun_birim": 13798.2,
+   "kategori": 88.18,
+   "promo": 184.23,
+   "gun_islem": 1469.04,
+   "birim_islem": 9.43,
+   "hafta_sonu": 116.68,
+   "tatil_endeks": 115.5,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "D",
+   "cluster": 9.0,
+   "acik_oran": 99.7,
+   "pay": 1.7,
+   "kume_endeks": null,
+   "kume_n": 2.0
+  },
+  {
+   "sube": 5,
+   "acik_gun": 672.0,
+   "birim": 6786969.67,
+   "islem": 856288.0,
+   "islem_gun": 670.0,
+   "gun_birim": 10099.66,
+   "kategori": 88.35,
+   "promo": 178.93,
+   "gun_islem": 1278.04,
+   "birim_islem": 7.93,
+   "hafta_sonu": 98.81,
+   "tatil_endeks": 110.69,
+   "city": "Santo Domingo",
+   "state": "Santo Domingo de los Tsachilas",
+   "type": "D",
+   "cluster": 4.0,
+   "acik_oran": 99.7,
+   "pay": 1.24,
+   "kume_endeks": 100.0,
+   "kume_n": 3.0
+  },
+  {
+   "sube": 6,
+   "acik_gun": 672.0,
+   "birim": 12374368.55,
+   "islem": 1217461.0,
+   "islem_gun": 669.0,
+   "gun_birim": 18414.24,
+   "kategori": 87.48,
+   "promo": 202.94,
+   "gun_islem": 1819.82,
+   "birim_islem": 10.16,
+   "hafta_sonu": 123.58,
+   "tatil_endeks": 117.02,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "D",
+   "cluster": 13.0,
+   "acik_oran": 99.7,
+   "pay": 2.26,
+   "kume_endeks": 109.17,
+   "kume_n": 4.0
+  },
+  {
+   "sube": 7,
+   "acik_gun": 672.0,
+   "birim": 13956763.38,
+   "islem": 1218802.0,
+   "islem_gun": 668.0,
+   "gun_birim": 20768.99,
+   "kategori": 90.13,
+   "promo": 189.04,
+   "gun_islem": 1824.55,
+   "birim_islem": 11.45,
+   "hafta_sonu": 93.4,
+   "tatil_endeks": 104.91,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "D",
+   "cluster": 8.0,
+   "acik_oran": 99.7,
+   "pay": 2.55,
+   "kume_endeks": 66.56,
+   "kume_n": 3.0
+  },
+  {
+   "sube": 8,
+   "acik_gun": 672.0,
+   "birim": 15340294.04,
+   "islem": 1833943.0,
+   "islem_gun": 669.0,
+   "gun_birim": 22827.82,
+   "kategori": 91.27,
+   "promo": 204.7,
+   "gun_islem": 2741.32,
+   "birim_islem": 8.36,
+   "hafta_sonu": 103.47,
+   "tatil_endeks": 108.39,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "D",
+   "cluster": 8.0,
+   "acik_oran": 99.7,
+   "pay": 2.81,
+   "kume_endeks": 100.0,
+   "kume_n": 3.0
+  },
+  {
+   "sube": 9,
+   "acik_gun": 672.0,
+   "birim": 12671666.61,
+   "islem": 1350691.0,
+   "islem_gun": 669.0,
+   "gun_birim": 18856.65,
+   "kategori": 90.13,
+   "promo": 222.62,
+   "gun_islem": 2018.97,
+   "birim_islem": 9.38,
+   "hafta_sonu": 116.57,
+   "tatil_endeks": 116.55,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "B",
+   "cluster": 6.0,
+   "acik_oran": 99.7,
+   "pay": 2.32,
+   "kume_endeks": 113.93,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 10,
+   "acik_gun": 672.0,
+   "birim": 4301374.83,
+   "islem": 599031.0,
+   "islem_gun": 669.0,
+   "gun_birim": 6400.86,
+   "kategori": 74.94,
+   "promo": 131.33,
+   "gun_islem": 895.41,
+   "birim_islem": 7.18,
+   "hafta_sonu": 113.91,
+   "tatil_endeks": 114.49,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "C",
+   "cluster": 15.0,
+   "acik_oran": 99.7,
+   "pay": 0.79,
+   "kume_endeks": 74.43,
+   "kume_n": 5.0
+  },
+  {
+   "sube": 11,
+   "acik_gun": 672.0,
+   "birim": 13274796.1,
+   "islem": 1548533.0,
+   "islem_gun": 669.0,
+   "gun_birim": 19754.16,
+   "kategori": 88.44,
+   "promo": 217.39,
+   "gun_islem": 2314.7,
+   "birim_islem": 8.57,
+   "hafta_sonu": 117.62,
+   "tatil_endeks": 113.45,
+   "city": "Cayambe",
+   "state": "Pichincha",
+   "type": "B",
+   "cluster": 6.0,
+   "acik_oran": 99.7,
+   "pay": 2.43,
+   "kume_endeks": 130.61,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 12,
+   "acik_gun": 672.0,
+   "birim": 5200382.88,
+   "islem": 804779.0,
+   "islem_gun": 669.0,
+   "gun_birim": 7738.66,
+   "kategori": 78.04,
+   "promo": 155.32,
+   "gun_islem": 1202.96,
+   "birim_islem": 6.46,
+   "hafta_sonu": 108.31,
+   "tatil_endeks": 110.32,
+   "city": "Latacunga",
+   "state": "Cotopaxi",
+   "type": "C",
+   "cluster": 15.0,
+   "acik_oran": 99.7,
+   "pay": 0.95,
+   "kume_endeks": 100.0,
+   "kume_n": 5.0
+  },
+  {
+   "sube": 13,
+   "acik_gun": 672.0,
+   "birim": 4694322.21,
+   "islem": 595714.0,
+   "islem_gun": 669.0,
+   "gun_birim": 6985.6,
+   "kategori": 75.88,
+   "promo": 135.75,
+   "gun_islem": 890.45,
+   "birim_islem": 7.88,
+   "hafta_sonu": 119.74,
+   "tatil_endeks": 111.68,
+   "city": "Latacunga",
+   "state": "Cotopaxi",
+   "type": "C",
+   "cluster": 15.0,
+   "acik_oran": 99.7,
+   "pay": 0.86,
+   "kume_endeks": 74.02,
+   "kume_n": 5.0
+  },
+  {
+   "sube": 14,
+   "acik_gun": 672.0,
+   "birim": 5347213.11,
+   "islem": 866372.0,
+   "islem_gun": 669.0,
+   "gun_birim": 7957.16,
+   "kategori": 76.06,
+   "promo": 147.53,
+   "gun_islem": 1295.03,
+   "birim_islem": 6.17,
+   "hafta_sonu": 102.07,
+   "tatil_endeks": 108.42,
+   "city": "Riobamba",
+   "state": "Chimborazo",
+   "type": "C",
+   "cluster": 7.0,
+   "acik_oran": 99.7,
+   "pay": 0.98,
+   "kume_endeks": null,
+   "kume_n": 2.0
+  },
+  {
+   "sube": 15,
+   "acik_gun": 672.0,
+   "birim": 5428434.71,
+   "islem": 882906.0,
+   "islem_gun": 669.0,
+   "gun_birim": 8078.03,
+   "kategori": 81.33,
+   "promo": 155.96,
+   "gun_islem": 1319.74,
+   "birim_islem": 6.15,
+   "hafta_sonu": 86.56,
+   "tatil_endeks": 104.05,
+   "city": "Ibarra",
+   "state": "Imbabura",
+   "type": "C",
+   "cluster": 15.0,
+   "acik_oran": 99.7,
+   "pay": 0.99,
+   "kume_endeks": 109.71,
+   "kume_n": 5.0
+  },
+  {
+   "sube": 16,
+   "acik_gun": 672.0,
+   "birim": 4384762.91,
+   "islem": 504600.0,
+   "islem_gun": 670.0,
+   "gun_birim": 6524.94,
+   "kategori": 73.08,
+   "promo": 144.45,
+   "gun_islem": 753.13,
+   "birim_islem": 8.69,
+   "hafta_sonu": 117.13,
+   "tatil_endeks": 114.7,
+   "city": "Santo Domingo",
+   "state": "Santo Domingo de los Tsachilas",
+   "type": "C",
+   "cluster": 3.0,
+   "acik_oran": 99.7,
+   "pay": 0.8,
+   "kume_endeks": 100.0,
+   "kume_n": 7.0
+  },
+  {
+   "sube": 17,
+   "acik_gun": 670.0,
+   "birim": 9589523.09,
+   "islem": 988436.0,
+   "islem_gun": 667.0,
+   "gun_birim": 14312.72,
+   "kategori": 81.28,
+   "promo": 179.55,
+   "gun_islem": 1481.91,
+   "birim_islem": 9.7,
+   "hafta_sonu": 121.66,
+   "tatil_endeks": 115.5,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "C",
+   "cluster": 12.0,
+   "acik_oran": 99.41,
+   "pay": 1.76,
+   "kume_endeks": null,
+   "kume_n": 1.0
+  },
+  {
+   "sube": 18,
+   "acik_gun": 562.0,
+   "birim": 6081281.48,
+   "islem": 711351.0,
+   "islem_gun": 559.0,
+   "gun_birim": 10820.79,
+   "kategori": 86.6,
+   "promo": 199.11,
+   "gun_islem": 1272.54,
+   "birim_islem": 8.55,
+   "hafta_sonu": 100.69,
+   "tatil_endeks": 106.98,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "B",
+   "cluster": 16.0,
+   "acik_oran": 83.38,
+   "pay": 1.11,
+   "kume_endeks": null,
+   "kume_n": 1.0
+  },
+  {
+   "sube": 19,
+   "acik_gun": 672.0,
+   "birim": 6288604.2,
+   "islem": 807575.0,
+   "islem_gun": 669.0,
+   "gun_birim": 9358.04,
+   "kategori": 81.74,
+   "promo": 146.22,
+   "gun_islem": 1207.14,
+   "birim_islem": 7.79,
+   "hafta_sonu": 125.48,
+   "tatil_endeks": 113.59,
+   "city": "Guaranda",
+   "state": "Bolivar",
+   "type": "C",
+   "cluster": 15.0,
+   "acik_oran": 99.7,
+   "pay": 1.15,
+   "kume_endeks": 100.35,
+   "kume_n": 5.0
+  },
+  {
+   "sube": 20,
+   "acik_gun": 672.0,
+   "birim": 10084206.13,
+   "islem": 1022018.0,
+   "islem_gun": 670.0,
+   "gun_birim": 15006.26,
+   "kategori": 87.04,
+   "promo": 212.68,
+   "gun_islem": 1525.4,
+   "birim_islem": 9.87,
+   "hafta_sonu": 139.58,
+   "tatil_endeks": 121.95,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "B",
+   "cluster": 6.0,
+   "acik_oran": 99.7,
+   "pay": 1.85,
+   "kume_endeks": 86.07,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 21,
+   "acik_gun": 672.0,
+   "birim": 8107208.89,
+   "islem": 722040.0,
+   "islem_gun": 670.0,
+   "gun_birim": 12064.3,
+   "kategori": 87.1,
+   "promo": 203.13,
+   "gun_islem": 1077.67,
+   "birim_islem": 11.23,
+   "hafta_sonu": 141.41,
+   "tatil_endeks": 118.59,
+   "city": "Santo Domingo",
+   "state": "Santo Domingo de los Tsachilas",
+   "type": "B",
+   "cluster": 6.0,
+   "acik_oran": 99.7,
+   "pay": 1.48,
+   "kume_endeks": 60.81,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 22,
+   "acik_gun": 672.0,
+   "birim": 4068630.73,
+   "islem": 501744.0,
+   "islem_gun": 670.0,
+   "gun_birim": 6054.51,
+   "kategori": 78.69,
+   "promo": 147.94,
+   "gun_islem": 748.87,
+   "birim_islem": 8.11,
+   "hafta_sonu": 111.06,
+   "tatil_endeks": 109.9,
+   "city": "Puyo",
+   "state": "Pastaza",
+   "type": "C",
+   "cluster": 7.0,
+   "acik_oran": 99.7,
+   "pay": 0.74,
+   "kume_endeks": null,
+   "kume_n": 2.0
+  },
+  {
+   "sube": 23,
+   "acik_gun": 672.0,
+   "birim": 5527157.59,
+   "islem": 679591.0,
+   "islem_gun": 670.0,
+   "gun_birim": 8224.94,
+   "kategori": 83.22,
+   "promo": 156.31,
+   "gun_islem": 1014.31,
+   "birim_islem": 8.13,
+   "hafta_sonu": 100.14,
+   "tatil_endeks": 111.41,
+   "city": "Ambato",
+   "state": "Tungurahua",
+   "type": "D",
+   "cluster": 9.0,
+   "acik_oran": 99.7,
+   "pay": 1.01,
+   "kume_endeks": null,
+   "kume_n": 2.0
+  },
+  {
+   "sube": 24,
+   "acik_gun": 672.0,
+   "birim": 12158910.86,
+   "islem": 1459155.0,
+   "islem_gun": 671.0,
+   "gun_birim": 18093.62,
+   "kategori": 89.13,
+   "promo": 192.6,
+   "gun_islem": 2174.6,
+   "birim_islem": 8.33,
+   "hafta_sonu": 89.97,
+   "tatil_endeks": 103.8,
+   "city": "Guayaquil",
+   "state": "Guayas",
+   "type": "D",
+   "cluster": 1.0,
+   "acik_oran": 99.7,
+   "pay": 2.23,
+   "kume_endeks": 136.66,
+   "kume_n": 3.0
+  },
+  {
+   "sube": 25,
+   "acik_gun": 608.0,
+   "birim": 5489111.98,
+   "islem": 590272.0,
+   "islem_gun": 606.0,
+   "gun_birim": 9028.14,
+   "kategori": 83.61,
+   "promo": 150.89,
+   "gun_islem": 974.05,
+   "birim_islem": 9.3,
+   "hafta_sonu": 132.25,
+   "tatil_endeks": 130.26,
+   "city": "Salinas",
+   "state": "Santa Elena",
+   "type": "D",
+   "cluster": 1.0,
+   "acik_oran": 90.21,
+   "pay": 1.0,
+   "kume_endeks": 61.21,
+   "kume_n": 3.0
+  },
+  {
+   "sube": 26,
+   "acik_gun": 672.0,
+   "birim": 3425226.16,
+   "islem": 370743.0,
+   "islem_gun": 671.0,
+   "gun_birim": 5097.06,
+   "kategori": 78.72,
+   "promo": 133.94,
+   "gun_islem": 552.52,
+   "birim_islem": 9.24,
+   "hafta_sonu": 110.39,
+   "tatil_endeks": 124.13,
+   "city": "Guayaquil",
+   "state": "Guayas",
+   "type": "D",
+   "cluster": 10.0,
+   "acik_oran": 99.7,
+   "pay": 0.63,
+   "kume_endeks": 46.09,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 27,
+   "acik_gun": 672.0,
+   "birim": 9887063.71,
+   "islem": 1066108.0,
+   "islem_gun": 670.0,
+   "gun_birim": 14712.89,
+   "kategori": 89.89,
+   "promo": 185.81,
+   "gun_islem": 1591.21,
+   "birim_islem": 9.27,
+   "hafta_sonu": 123.01,
+   "tatil_endeks": 111.46,
+   "city": "Daule",
+   "state": "Guayas",
+   "type": "D",
+   "cluster": 1.0,
+   "acik_oran": 99.7,
+   "pay": 1.81,
+   "kume_endeks": 100.0,
+   "kume_n": 3.0
+  },
+  {
+   "sube": 28,
+   "acik_gun": 672.0,
+   "birim": 9528535.61,
+   "islem": 829502.0,
+   "islem_gun": 670.0,
+   "gun_birim": 14179.37,
+   "kategori": 84.38,
+   "promo": 204.92,
+   "gun_islem": 1238.06,
+   "birim_islem": 11.49,
+   "hafta_sonu": 128.88,
+   "tatil_endeks": 116.74,
+   "city": "Guayaquil",
+   "state": "Guayas",
+   "type": "E",
+   "cluster": 10.0,
+   "acik_oran": 99.7,
+   "pay": 1.74,
+   "kume_endeks": 103.27,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 29,
+   "acik_gun": 672.0,
+   "birim": 7830422.67,
+   "islem": 761994.0,
+   "islem_gun": 670.0,
+   "gun_birim": 11652.41,
+   "kategori": 84.6,
+   "promo": 207.94,
+   "gun_islem": 1137.3,
+   "birim_islem": 10.28,
+   "hafta_sonu": 119.59,
+   "tatil_endeks": 111.77,
+   "city": "Guayaquil",
+   "state": "Guayas",
+   "type": "E",
+   "cluster": 10.0,
+   "acik_oran": 99.7,
+   "pay": 1.43,
+   "kume_endeks": 94.87,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 30,
+   "acik_gun": 672.0,
+   "birim": 3693301.41,
+   "islem": 474988.0,
+   "islem_gun": 671.0,
+   "gun_birim": 5495.98,
+   "kategori": 76.1,
+   "promo": 132.34,
+   "gun_islem": 707.88,
+   "birim_islem": 7.78,
+   "hafta_sonu": 96.6,
+   "tatil_endeks": 105.67,
+   "city": "Guayaquil",
+   "state": "Guayas",
+   "type": "C",
+   "cluster": 3.0,
+   "acik_oran": 99.7,
+   "pay": 0.68,
+   "kume_endeks": 93.99,
+   "kume_n": 7.0
+  },
+  {
+   "sube": 31,
+   "acik_gun": 672.0,
+   "birim": 8810674.36,
+   "islem": 940392.0,
+   "islem_gun": 671.0,
+   "gun_birim": 13111.12,
+   "kategori": 85.46,
+   "promo": 193.48,
+   "gun_islem": 1401.48,
+   "birim_islem": 9.37,
+   "hafta_sonu": 117.46,
+   "tatil_endeks": 118.07,
+   "city": "Babahoyo",
+   "state": "Los Rios",
+   "type": "B",
+   "cluster": 10.0,
+   "acik_oran": 99.7,
+   "pay": 1.61,
+   "kume_endeks": 116.9,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 32,
+   "acik_gun": 672.0,
+   "birim": 2925084.46,
+   "islem": 416416.0,
+   "islem_gun": 671.0,
+   "gun_birim": 4352.8,
+   "kategori": 67.66,
+   "promo": 115.81,
+   "gun_islem": 620.59,
+   "birim_islem": 7.02,
+   "hafta_sonu": 112.24,
+   "tatil_endeks": 115.31,
+   "city": "Guayaquil",
+   "state": "Guayas",
+   "type": "C",
+   "cluster": 3.0,
+   "acik_oran": 99.7,
+   "pay": 0.54,
+   "kume_endeks": 82.4,
+   "kume_n": 7.0
+  },
+  {
+   "sube": 33,
+   "acik_gun": 672.0,
+   "birim": 6516864.95,
+   "islem": 627818.0,
+   "islem_gun": 671.0,
+   "gun_birim": 9697.72,
+   "kategori": 76.42,
+   "promo": 172.21,
+   "gun_islem": 935.65,
+   "birim_islem": 10.38,
+   "hafta_sonu": 112.58,
+   "tatil_endeks": 112.55,
+   "city": "Quevedo",
+   "state": "Los Rios",
+   "type": "C",
+   "cluster": 3.0,
+   "acik_oran": 99.7,
+   "pay": 1.19,
+   "kume_endeks": 124.23,
+   "kume_n": 7.0
+  },
+  {
+   "sube": 34,
+   "acik_gun": 672.0,
+   "birim": 7540551.68,
+   "islem": 1445619.0,
+   "islem_gun": 671.0,
+   "gun_birim": 11221.06,
+   "kategori": 88.44,
+   "promo": 190.03,
+   "gun_islem": 2154.42,
+   "birim_islem": 5.22,
+   "hafta_sonu": 106.32,
+   "tatil_endeks": 105.81,
+   "city": "Guayaquil",
+   "state": "Guayas",
+   "type": "B",
+   "cluster": 6.0,
+   "acik_oran": 99.7,
+   "pay": 1.38,
+   "kume_endeks": 121.57,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 35,
+   "acik_gun": 672.0,
+   "birim": 3805415.87,
+   "islem": 470822.0,
+   "islem_gun": 670.0,
+   "gun_birim": 5662.82,
+   "kategori": 68.16,
+   "promo": 134.26,
+   "gun_islem": 702.72,
+   "birim_islem": 8.08,
+   "hafta_sonu": 116.45,
+   "tatil_endeks": 117.67,
+   "city": "Playas",
+   "state": "Guayas",
+   "type": "C",
+   "cluster": 3.0,
+   "acik_oran": 99.7,
+   "pay": 0.7,
+   "kume_endeks": 93.31,
+   "kume_n": 7.0
+  },
+  {
+   "sube": 36,
+   "acik_gun": 672.0,
+   "birim": 8120226.09,
+   "islem": 776957.0,
+   "islem_gun": 670.0,
+   "gun_birim": 12083.67,
+   "kategori": 80.6,
+   "promo": 201.13,
+   "gun_islem": 1159.64,
+   "birim_islem": 10.45,
+   "hafta_sonu": 109.88,
+   "tatil_endeks": 111.76,
+   "city": "Libertad",
+   "state": "Guayas",
+   "type": "E",
+   "cluster": 10.0,
+   "acik_oran": 99.7,
+   "pay": 1.49,
+   "kume_endeks": 96.73,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 37,
+   "acik_gun": 672.0,
+   "birim": 9194853.44,
+   "islem": 971033.0,
+   "islem_gun": 671.0,
+   "gun_birim": 13682.82,
+   "kategori": 89.05,
+   "promo": 185.25,
+   "gun_islem": 1447.14,
+   "birim_islem": 9.47,
+   "hafta_sonu": 90.27,
+   "tatil_endeks": 105.12,
+   "city": "Cuenca",
+   "state": "Azuay",
+   "type": "D",
+   "cluster": 2.0,
+   "acik_oran": 99.7,
+   "pay": 1.68,
+   "kume_endeks": null,
+   "kume_n": 2.0
+  },
+  {
+   "sube": 38,
+   "acik_gun": 672.0,
+   "birim": 8537214.63,
+   "islem": 1044396.0,
+   "islem_gun": 671.0,
+   "gun_birim": 12704.19,
+   "kategori": 88.24,
+   "promo": 176.03,
+   "gun_islem": 1556.48,
+   "birim_islem": 8.17,
+   "hafta_sonu": 138.31,
+   "tatil_endeks": 116.82,
+   "city": "Loja",
+   "state": "Loja",
+   "type": "D",
+   "cluster": 4.0,
+   "acik_oran": 99.7,
+   "pay": 1.56,
+   "kume_endeks": 121.79,
+   "kume_n": 3.0
+  },
+  {
+   "sube": 39,
+   "acik_gun": 672.0,
+   "birim": 10516883.91,
+   "islem": 947126.0,
+   "islem_gun": 671.0,
+   "gun_birim": 15650.12,
+   "kategori": 90.52,
+   "promo": 215.58,
+   "gun_islem": 1411.51,
+   "birim_islem": 11.1,
+   "hafta_sonu": 123.5,
+   "tatil_endeks": 111.1,
+   "city": "Cuenca",
+   "state": "Azuay",
+   "type": "B",
+   "cluster": 6.0,
+   "acik_oran": 99.7,
+   "pay": 1.92,
+   "kume_endeks": 79.65,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 40,
+   "acik_gun": 672.0,
+   "birim": 9611637.72,
+   "islem": 906547.0,
+   "islem_gun": 670.0,
+   "gun_birim": 14303.03,
+   "kategori": 80.01,
+   "promo": 178.27,
+   "gun_islem": 1353.06,
+   "birim_islem": 10.6,
+   "hafta_sonu": 95.25,
+   "tatil_endeks": 103.79,
+   "city": "Machala",
+   "state": "El Oro",
+   "type": "C",
+   "cluster": 3.0,
+   "acik_oran": 99.7,
+   "pay": 1.76,
+   "kume_endeks": 179.66,
+   "kume_n": 7.0
+  },
+  {
+   "sube": 41,
+   "acik_gun": 672.0,
+   "birim": 7922940.02,
+   "islem": 757697.0,
+   "islem_gun": 670.0,
+   "gun_birim": 11790.09,
+   "kategori": 88.35,
+   "promo": 171.62,
+   "gun_islem": 1130.89,
+   "birim_islem": 10.46,
+   "hafta_sonu": 125.82,
+   "tatil_endeks": 116.64,
+   "city": "Machala",
+   "state": "El Oro",
+   "type": "D",
+   "cluster": 4.0,
+   "acik_oran": 99.7,
+   "pay": 1.45,
+   "kume_endeks": 88.49,
+   "kume_n": 3.0
+  },
+  {
+   "sube": 42,
+   "acik_gun": 672.0,
+   "birim": 8317876.5,
+   "islem": 743866.0,
+   "islem_gun": 670.0,
+   "gun_birim": 12377.79,
+   "kategori": 88.29,
+   "promo": 179.67,
+   "gun_islem": 1110.25,
+   "birim_islem": 11.18,
+   "hafta_sonu": 128.56,
+   "tatil_endeks": 111.56,
+   "city": "Cuenca",
+   "state": "Azuay",
+   "type": "D",
+   "cluster": 2.0,
+   "acik_oran": 99.7,
+   "pay": 1.52,
+   "kume_endeks": null,
+   "kume_n": 2.0
+  },
+  {
+   "sube": 43,
+   "acik_gun": 668.0,
+   "birim": 8218194.57,
+   "islem": 881885.0,
+   "islem_gun": 666.0,
+   "gun_birim": 12302.69,
+   "kategori": 75.02,
+   "promo": 163.41,
+   "gun_islem": 1324.15,
+   "birim_islem": 9.32,
+   "hafta_sonu": 111.57,
+   "tatil_endeks": 106.58,
+   "city": "Esmeraldas",
+   "state": "Esmeraldas",
+   "type": "E",
+   "cluster": 10.0,
+   "acik_oran": 99.11,
+   "pay": 1.5,
+   "kume_endeks": 110.45,
+   "kume_n": 6.0
+  },
+  {
+   "sube": 44,
+   "acik_gun": 672.0,
+   "birim": 30631773.47,
+   "islem": 2949643.0,
+   "islem_gun": 670.0,
+   "gun_birim": 45583.0,
+   "kategori": 93.41,
+   "promo": 238.24,
+   "gun_islem": 4402.45,
+   "birim_islem": 10.38,
+   "hafta_sonu": 123.0,
+   "tatil_endeks": 114.61,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "A",
+   "cluster": 5.0,
+   "acik_oran": 99.7,
+   "pay": 5.61,
+   "kume_endeks": null,
+   "kume_n": 1.0
+  },
+  {
+   "sube": 45,
+   "acik_gun": 672.0,
+   "birim": 27462364.11,
+   "islem": 2517062.0,
+   "islem_gun": 670.0,
+   "gun_birim": 40866.61,
+   "kategori": 91.82,
+   "promo": 235.51,
+   "gun_islem": 3756.81,
+   "birim_islem": 10.91,
+   "hafta_sonu": 127.22,
+   "tatil_endeks": 115.21,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "A",
+   "cluster": 11.0,
+   "acik_oran": 99.7,
+   "pay": 5.03,
+   "kume_endeks": null,
+   "kume_n": 2.0
+  },
+  {
+   "sube": 46,
+   "acik_gun": 672.0,
+   "birim": 20059142.71,
+   "islem": 2336492.0,
+   "islem_gun": 670.0,
+   "gun_birim": 29849.91,
+   "kategori": 91.77,
+   "promo": 229.25,
+   "gun_islem": 3487.3,
+   "birim_islem": 8.59,
+   "hafta_sonu": 141.65,
+   "tatil_endeks": 121.85,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "A",
+   "cluster": 14.0,
+   "acik_oran": 99.7,
+   "pay": 3.67,
+   "kume_endeks": 108.0,
+   "kume_n": 4.0
+  },
+  {
+   "sube": 47,
+   "acik_gun": 672.0,
+   "birim": 25572664.56,
+   "islem": 2630210.0,
+   "islem_gun": 670.0,
+   "gun_birim": 38054.56,
+   "kategori": 92.8,
+   "promo": 234.93,
+   "gun_islem": 3925.69,
+   "birim_islem": 9.72,
+   "hafta_sonu": 126.82,
+   "tatil_endeks": 115.85,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "A",
+   "cluster": 14.0,
+   "acik_oran": 99.7,
+   "pay": 4.68,
+   "kume_endeks": 121.57,
+   "kume_n": 4.0
+  },
+  {
+   "sube": 48,
+   "acik_gun": 672.0,
+   "birim": 17094688.23,
+   "islem": 1990417.0,
+   "islem_gun": 670.0,
+   "gun_birim": 25438.52,
+   "kategori": 89.79,
+   "promo": 223.0,
+   "gun_islem": 2970.77,
+   "birim_islem": 8.59,
+   "hafta_sonu": 149.01,
+   "tatil_endeks": 123.9,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "A",
+   "cluster": 14.0,
+   "acik_oran": 99.7,
+   "pay": 3.13,
+   "kume_endeks": 92.0,
+   "kume_n": 4.0
+  },
+  {
+   "sube": 49,
+   "acik_gun": 672.0,
+   "birim": 23945284.03,
+   "islem": 2049301.0,
+   "islem_gun": 670.0,
+   "gun_birim": 35632.86,
+   "kategori": 92.11,
+   "promo": 226.6,
+   "gun_islem": 3058.66,
+   "birim_islem": 11.68,
+   "hafta_sonu": 119.68,
+   "tatil_endeks": 116.44,
+   "city": "Quito",
+   "state": "Pichincha",
+   "type": "A",
+   "cluster": 11.0,
+   "acik_oran": 99.7,
+   "pay": 4.38,
+   "kume_endeks": null,
+   "kume_n": 2.0
+  },
+  {
+   "sube": 50,
+   "acik_gun": 672.0,
+   "birim": 13781062.04,
+   "islem": 1706079.0,
+   "islem_gun": 670.0,
+   "gun_birim": 20507.53,
+   "kategori": 90.26,
+   "promo": 210.29,
+   "gun_islem": 2546.39,
+   "birim_islem": 8.08,
+   "hafta_sonu": 133.45,
+   "tatil_endeks": 117.45,
+   "city": "Ambato",
+   "state": "Tungurahua",
+   "type": "A",
+   "cluster": 14.0,
+   "acik_oran": 99.7,
+   "pay": 2.52,
+   "kume_endeks": 78.86,
+   "kume_n": 4.0
+  },
+  {
+   "sube": 51,
+   "acik_gun": 672.0,
+   "birim": 15875743.67,
+   "islem": 1121542.0,
+   "islem_gun": 670.0,
+   "gun_birim": 23624.62,
+   "kategori": 90.72,
+   "promo": 200.13,
+   "gun_islem": 1673.94,
+   "birim_islem": 14.16,
+   "hafta_sonu": 112.47,
+   "tatil_endeks": 115.47,
+   "city": "Guayaquil",
+   "state": "Guayas",
+   "type": "A",
+   "cluster": 17.0,
+   "acik_oran": 99.7,
+   "pay": 2.91,
+   "kume_endeks": null,
+   "kume_n": 1.0
+  },
+  {
+   "sube": 53,
+   "acik_gun": 672.0,
+   "birim": 8013717.31,
+   "islem": 763370.0,
+   "islem_gun": 670.0,
+   "gun_birim": 11925.17,
+   "kategori": 87.32,
+   "promo": 266.03,
+   "gun_islem": 1139.36,
+   "birim_islem": 10.5,
+   "hafta_sonu": 127.52,
+   "tatil_endeks": 128.87,
+   "city": "Manta",
+   "state": "Manabi",
+   "type": "D",
+   "cluster": 13.0,
+   "acik_oran": 99.7,
+   "pay": 1.47,
+   "kume_endeks": 68.35,
+   "kume_n": 4.0
+  },
+  {
+   "sube": 54,
+   "acik_gun": 672.0,
+   "birim": 5647651.68,
+   "islem": 566691.0,
+   "islem_gun": 670.0,
+   "gun_birim": 8404.24,
+   "kategori": 73.86,
+   "promo": 189.1,
+   "gun_islem": 845.81,
+   "birim_islem": 9.97,
+   "hafta_sonu": 128.61,
+   "tatil_endeks": 115.39,
+   "city": "El Carmen",
+   "state": "Manabi",
+   "type": "C",
+   "cluster": 3.0,
+   "acik_oran": 99.7,
+   "pay": 1.03,
+   "kume_endeks": 112.3,
+   "kume_n": 7.0
+  }
+ ],
+ "pencere": {
+  "bas": "2015-10-10",
+  "son": "2017-08-15",
+  "takvim_gun": 676,
+  "sube": 53,
+  "disarida": {
+   "52": {
+    "acilis": "2017-04-20",
+    "acik_gun": 118
+   }
+  },
+  "en_az_acik_gun": 562,
+  "gerekce": "tum subelerin (52 haric) acik oldugu en genis aralik"
+ },
+ "normalize_etki": {
+  "spearman": 0.929,
+  "ort_sira_degisimi": 4.3,
+  "max_sira_degisimi": 15,
+  "bes_sira_ustu": 19,
+  "sube_sayisi": 53,
+  "sube52_toplam_sira": 54,
+  "ornek": [
+   {
+    "sube": 20,
+    "toplam_sira": 35,
+    "gunluk_sira": 20,
+    "acilis": "2015-02-13",
+    "acik_oran": 99.7
+   },
+   {
+    "sube": 34,
+    "toplam_sira": 26,
+    "gunluk_sira": 12,
+    "acilis": "2013-01-02",
+    "acik_oran": 99.7
+   },
+   {
+    "sube": 33,
+    "toplam_sira": 31,
+    "gunluk_sira": 44,
+    "acilis": "2013-01-02",
+    "acik_oran": 99.7
+   },
+   {
+    "sube": 1,
+    "toplam_sira": 32,
+    "gunluk_sira": 21,
+    "acilis": "2013-01-02",
+    "acik_oran": 99.7
+   },
+   {
+    "sube": 28,
+    "toplam_sira": 23,
+    "gunluk_sira": 33,
+    "acilis": "2013-01-02",
+    "acik_oran": 99.7
+   },
+   {
+    "sube": 14,
+    "toplam_sira": 39,
+    "gunluk_sira": 30,
+    "acilis": "2013-01-02",
+    "acik_oran": 99.7
+   }
+  ]
+ },
+ "acik_oran_dusuk": [
+  {
+   "sube": 18,
+   "acik_oran": 83.4,
+   "kapali_gun": 112
+  },
+  {
+   "sube": 25,
+   "acik_oran": 90.2,
+   "kapali_gun": 66
+  },
+  {
+   "sube": 43,
+   "acik_oran": 99.1,
+   "kapali_gun": 6
+  },
+  {
+   "sube": 17,
+   "acik_oran": 99.4,
+   "kapali_gun": 4
+  },
+  {
+   "sube": 1,
+   "acik_oran": 99.7,
+   "kapali_gun": 2
+  }
+ ],
+ "sube52": {
+  "acilis": "2017-04-20",
+  "acik_gun": 118,
+  "gun_islem": 2334.0,
+  "gun_birim": 22849.0,
+  "pencere_medyan_islem": 1353.0,
+  "not": "118 acik gun yalnizca 2017 Nisan-Agustos arasini kapsar; mevsimsel olarak diger subelerle ayni donemi gormedigi icin siralamaya alinmadi."
+ },
+ "eyalet": [
+  {
+   "state": "Azuay",
+   "sube": 3,
+   "acik_gun": 2016,
+   "birim": 28029613.8478632,
+   "islem": 2662025.0,
+   "gun_islem": 1323.0,
+   "gun_birim": 13904.0,
+   "kategori": 89.3,
+   "birim_islem": 10.53,
+   "pay": 5.13
+  },
+  {
+   "state": "Bolivar",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 6288604.20195,
+   "islem": 807575.0,
+   "gun_islem": 1207.0,
+   "gun_birim": 9358.0,
+   "kategori": 81.7,
+   "birim_islem": 7.79,
+   "pay": 1.15
+  },
+  {
+   "state": "Chimborazo",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 5347213.106849,
+   "islem": 866372.0,
+   "gun_islem": 1295.0,
+   "gun_birim": 7957.0,
+   "kategori": 76.1,
+   "birim_islem": 6.17,
+   "pay": 0.98
+  },
+  {
+   "state": "Cotopaxi",
+   "sube": 2,
+   "acik_gun": 1344,
+   "birim": 9894705.08208,
+   "islem": 1400493.0,
+   "gun_islem": 1047.0,
+   "gun_birim": 7362.0,
+   "kategori": 77.0,
+   "birim_islem": 7.07,
+   "pay": 1.81
+  },
+  {
+   "state": "El Oro",
+   "sube": 2,
+   "acik_gun": 1344,
+   "birim": 17534577.7377498,
+   "islem": 1664244.0,
+   "gun_islem": 1242.0,
+   "gun_birim": 13047.0,
+   "kategori": 84.2,
+   "birim_islem": 10.54,
+   "pay": 3.21
+  },
+  {
+   "state": "Esmeraldas",
+   "sube": 1,
+   "acik_gun": 668,
+   "birim": 8218194.568346,
+   "islem": 881885.0,
+   "gun_islem": 1324.0,
+   "gun_birim": 12303.0,
+   "kategori": 75.0,
+   "birim_islem": 9.32,
+   "pay": 1.5
+  },
+  {
+   "state": "Guayas",
+   "sube": 11,
+   "acik_gun": 7392,
+   "birim": 84790482.1937583,
+   "islem": 9193846.0,
+   "gun_islem": 1247.0,
+   "gun_birim": 11471.0,
+   "kategori": 81.7,
+   "birim_islem": 9.22,
+   "pay": 15.52
+  },
+  {
+   "state": "Imbabura",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 5428434.70873,
+   "islem": 882906.0,
+   "gun_islem": 1320.0,
+   "gun_birim": 8078.0,
+   "kategori": 81.3,
+   "birim_islem": 6.15,
+   "pay": 0.99
+  },
+  {
+   "state": "Loja",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 8537214.6312392,
+   "islem": 1044396.0,
+   "gun_islem": 1556.0,
+   "gun_birim": 12704.0,
+   "kategori": 88.2,
+   "birim_islem": 8.17,
+   "pay": 1.56
+  },
+  {
+   "state": "Los Rios",
+   "sube": 2,
+   "acik_gun": 1344,
+   "birim": 15327539.304791,
+   "islem": 1568210.0,
+   "gun_islem": 1169.0,
+   "gun_birim": 11404.0,
+   "kategori": 80.9,
+   "birim_islem": 9.77,
+   "pay": 2.81
+  },
+  {
+   "state": "Manabi",
+   "sube": 2,
+   "acik_gun": 1344,
+   "birim": 13661368.9931669,
+   "islem": 1330061.0,
+   "gun_islem": 993.0,
+   "gun_birim": 10165.0,
+   "kategori": 80.6,
+   "birim_islem": 10.27,
+   "pay": 2.5
+  },
+  {
+   "state": "Pastaza",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 4068630.73079,
+   "islem": 501744.0,
+   "gun_islem": 749.0,
+   "gun_birim": 6055.0,
+   "kategori": 78.7,
+   "birim_islem": 8.11,
+   "pay": 0.74
+  },
+  {
+   "state": "Pichincha",
+   "sube": 19,
+   "acik_gun": 12656,
+   "birim": 295155947.5445665,
+   "islem": 30409535.0,
+   "gun_islem": 2412.0,
+   "gun_birim": 23321.0,
+   "kategori": 88.9,
+   "birim_islem": 9.71,
+   "pay": 54.02
+  },
+  {
+   "state": "Santa Elena",
+   "sube": 1,
+   "acik_gun": 608,
+   "birim": 5489111.9849185,
+   "islem": 590272.0,
+   "gun_islem": 974.0,
+   "gun_birim": 9028.0,
+   "kategori": 83.6,
+   "birim_islem": 9.3,
+   "pay": 1.0
+  },
+  {
+   "state": "Santo Domingo de los Tsachilas",
+   "sube": 3,
+   "acik_gun": 2016,
+   "birim": 19278941.4696465,
+   "islem": 2082928.0,
+   "gun_islem": 1036.0,
+   "gun_birim": 9563.0,
+   "kategori": 82.8,
+   "birim_islem": 9.26,
+   "pay": 3.53
+  },
+  {
+   "state": "Tungurahua",
+   "sube": 2,
+   "acik_gun": 1344,
+   "birim": 19308219.6374613,
+   "islem": 2385670.0,
+   "gun_islem": 1780.0,
+   "gun_birim": 14366.0,
+   "kategori": 86.7,
+   "birim_islem": 8.09,
+   "pay": 3.53
+  }
+ ],
+ "sehir": [
+  {
+   "city": "Ambato",
+   "sube": 2,
+   "acik_gun": 1344,
+   "birim": 19308219.6374613,
+   "islem": 2385670.0,
+   "gun_islem": 1780.0,
+   "gun_birim": 14366.0,
+   "kategori": 86.7,
+   "birim_islem": 8.09,
+   "pay": 3.53
+  },
+  {
+   "city": "Babahoyo",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 8810674.355117,
+   "islem": 940392.0,
+   "gun_islem": 1401.0,
+   "gun_birim": 13111.0,
+   "kategori": 85.5,
+   "birim_islem": 9.37,
+   "pay": 1.61
+  },
+  {
+   "city": "Cayambe",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 13274796.101079,
+   "islem": 1548533.0,
+   "gun_islem": 2315.0,
+   "gun_birim": 19754.0,
+   "kategori": 88.4,
+   "birim_islem": 8.57,
+   "pay": 2.43
+  },
+  {
+   "city": "Cuenca",
+   "sube": 3,
+   "acik_gun": 2016,
+   "birim": 28029613.8478632,
+   "islem": 2662025.0,
+   "gun_islem": 1323.0,
+   "gun_birim": 13904.0,
+   "kategori": 89.3,
+   "birim_islem": 10.53,
+   "pay": 5.13
+  },
+  {
+   "city": "Daule",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 9887063.7059805,
+   "islem": 1066108.0,
+   "gun_islem": 1591.0,
+   "gun_birim": 14713.0,
+   "kategori": 89.9,
+   "birim_islem": 9.27,
+   "pay": 1.81
+  },
+  {
+   "city": "El Carmen",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 5647651.681124,
+   "islem": 566691.0,
+   "gun_islem": 846.0,
+   "gun_birim": 8404.0,
+   "kategori": 73.9,
+   "birim_islem": 9.97,
+   "pay": 1.03
+  },
+  {
+   "city": "Esmeraldas",
+   "sube": 1,
+   "acik_gun": 668,
+   "birim": 8218194.568346,
+   "islem": 881885.0,
+   "gun_islem": 1324.0,
+   "gun_birim": 12303.0,
+   "kategori": 75.0,
+   "birim_islem": 9.32,
+   "pay": 1.5
+  },
+  {
+   "city": "Guaranda",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 6288604.20195,
+   "islem": 807575.0,
+   "gun_islem": 1207.0,
+   "gun_birim": 9358.0,
+   "kategori": 81.7,
+   "birim_islem": 7.79,
+   "pay": 1.15
+  },
+  {
+   "city": "Guayaquil",
+   "sube": 8,
+   "acik_gun": 5376,
+   "birim": 62977776.5284993,
+   "islem": 6879959.0,
+   "gun_islem": 1282.0,
+   "gun_birim": 11715.0,
+   "kategori": 82.5,
+   "birim_islem": 9.15,
+   "pay": 11.53
+  },
+  {
+   "city": "Ibarra",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 5428434.70873,
+   "islem": 882906.0,
+   "gun_islem": 1320.0,
+   "gun_birim": 8078.0,
+   "kategori": 81.3,
+   "birim_islem": 6.15,
+   "pay": 0.99
+  },
+  {
+   "city": "Latacunga",
+   "sube": 2,
+   "acik_gun": 1344,
+   "birim": 9894705.08208,
+   "islem": 1400493.0,
+   "gun_islem": 1047.0,
+   "gun_birim": 7362.0,
+   "kategori": 77.0,
+   "birim_islem": 7.07,
+   "pay": 1.81
+  },
+  {
+   "city": "Libertad",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 8120226.093176,
+   "islem": 776957.0,
+   "gun_islem": 1160.0,
+   "gun_birim": 12084.0,
+   "kategori": 80.6,
+   "birim_islem": 10.45,
+   "pay": 1.49
+  },
+  {
+   "city": "Loja",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 8537214.6312392,
+   "islem": 1044396.0,
+   "gun_islem": 1556.0,
+   "gun_birim": 12704.0,
+   "kategori": 88.2,
+   "birim_islem": 8.17,
+   "pay": 1.56
+  },
+  {
+   "city": "Machala",
+   "sube": 2,
+   "acik_gun": 1344,
+   "birim": 17534577.7377498,
+   "islem": 1664244.0,
+   "gun_islem": 1242.0,
+   "gun_birim": 13047.0,
+   "kategori": 84.2,
+   "birim_islem": 10.54,
+   "pay": 3.21
+  },
+  {
+   "city": "Manta",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 8013717.3120429,
+   "islem": 763370.0,
+   "gun_islem": 1139.0,
+   "gun_birim": 11925.0,
+   "kategori": 87.3,
+   "birim_islem": 10.5,
+   "pay": 1.47
+  },
+  {
+   "city": "Playas",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 3805415.8661025,
+   "islem": 470822.0,
+   "gun_islem": 703.0,
+   "gun_birim": 5663.0,
+   "kategori": 68.2,
+   "birim_islem": 8.08,
+   "pay": 0.7
+  },
+  {
+   "city": "Puyo",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 4068630.73079,
+   "islem": 501744.0,
+   "gun_islem": 749.0,
+   "gun_birim": 6055.0,
+   "kategori": 78.7,
+   "birim_islem": 8.11,
+   "pay": 0.74
+  },
+  {
+   "city": "Quevedo",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 6516864.949674,
+   "islem": 627818.0,
+   "gun_islem": 936.0,
+   "gun_birim": 9698.0,
+   "kategori": 76.4,
+   "birim_islem": 10.38,
+   "pay": 1.19
+  },
+  {
+   "city": "Quito",
+   "sube": 18,
+   "acik_gun": 11984,
+   "birim": 281881151.4434875,
+   "islem": 28861002.0,
+   "gun_islem": 2418.0,
+   "gun_birim": 23521.0,
+   "kategori": 88.9,
+   "birim_islem": 9.77,
+   "pay": 51.59
+  },
+  {
+   "city": "Riobamba",
+   "sube": 1,
+   "acik_gun": 672,
+   "birim": 5347213.106849,
+   "islem": 866372.0,
+   "gun_islem": 1295.0,
+   "gun_birim": 7957.0,
+   "kategori": 76.1,
+   "birim_islem": 6.17,
+   "pay": 0.98
+  },
+  {
+   "city": "Salinas",
+   "sube": 1,
+   "acik_gun": 608,
+   "birim": 5489111.9849185,
+   "islem": 590272.0,
+   "gun_islem": 974.0,
+   "gun_birim": 9028.0,
+   "kategori": 83.6,
+   "birim_islem": 9.3,
+   "pay": 1.0
+  },
+  {
+   "city": "Santo Domingo",
+   "sube": 3,
+   "acik_gun": 2016,
+   "birim": 19278941.4696465,
+   "islem": 2082928.0,
+   "gun_islem": 1036.0,
+   "gun_birim": 9563.0,
+   "kategori": 82.8,
+   "birim_islem": 9.26,
+   "pay": 3.53
+  }
+ ],
+ "harita_notu": "Konum kaynagi stores.csv'deki sehir ve eyalet ADLARIDIR; veri setinde koordinat, adres veya posta kodu yoktur. Harita bu yuzden nokta degil, eyalet duzeyinde toplulastirilmis gorsellestirmedir. Sube duzeyinde konum ifsa edilmez; eyalet adlari Ekvador'un resmi idari bolumleridir.",
+ "bolge_yogunlasma": {
+  "pichincha_sube": 19,
+  "pichincha_pay": 54.0,
+  "guayas_sube": 11,
+  "guayas_pay": 15.5,
+  "tek_subeli_eyalet": 7
+ },
+ "tip": [
+  {
+   "type": "A",
+   "sube": 8,
+   "acik_gun": 5376,
+   "birim": 174422722.8395028,
+   "islem": 17300746.0,
+   "gun_islem": 3228.0,
+   "gun_birim": 32445.0,
+   "kategori": 91.6,
+   "birim_islem": 10.08,
+   "pay": 31.92
+  },
+  {
+   "type": "B",
+   "sube": 8,
+   "acik_gun": 5266,
+   "birim": 77087269.1482838,
+   "islem": 8687770.0,
+   "gun_islem": 1655.0,
+   "gun_birim": 14639.0,
+   "kategori": 88.0,
+   "birim_islem": 8.87,
+   "pay": 14.11
+  },
+  {
+   "type": "C",
+   "sube": 15,
+   "acik_gun": 10078,
+   "birim": 81503204.7391212,
+   "islem": 10014439.0,
+   "gun_islem": 997.0,
+   "gun_birim": 8087.0,
+   "kategori": 76.2,
+   "birim_islem": 8.14,
+   "pay": 14.92
+  },
+  {
+   "type": "D",
+   "sube": 18,
+   "acik_gun": 12032,
+   "birim": 179648224.0730174,
+   "islem": 19018869.0,
+   "gun_islem": 1586.0,
+   "gun_birim": 14931.0,
+   "kategori": 88.0,
+   "birim_islem": 9.45,
+   "pay": 32.88
+  },
+  {
+   "type": "E",
+   "sube": 4,
+   "acik_gun": 2684,
+   "birim": 33697378.943981,
+   "islem": 3250338.0,
+   "gun_islem": 1215.0,
+   "gun_birim": 12555.0,
+   "kategori": 81.2,
+   "birim_islem": 10.37,
+   "pay": 6.17
+  }
+ ],
+ "kume": [
+  {
+   "cluster": 1,
+   "sube": 3,
+   "acik_gun": 1952,
+   "birim": 27535086.5554665,
+   "islem": 3115535.0,
+   "gun_islem": 1600.0,
+   "gun_birim": 14106.0,
+   "kategori": 87.7,
+   "birim_islem": 8.84,
+   "pay": 7.04
+  },
+  {
+   "cluster": 3,
+   "sube": 7,
+   "acik_gun": 4704,
+   "birim": 36584718.9937402,
+   "islem": 3967882.0,
+   "gun_islem": 845.0,
+   "gun_birim": 7777.0,
+   "kategori": 73.6,
+   "birim_islem": 9.22,
+   "pay": 9.36
+  },
+  {
+   "cluster": 4,
+   "sube": 3,
+   "acik_gun": 2016,
+   "birim": 23247124.3199028,
+   "islem": 2658381.0,
+   "gun_islem": 1322.0,
+   "gun_birim": 11531.0,
+   "kategori": 88.3,
+   "birim_islem": 8.74,
+   "pay": 5.94
+  },
+  {
+   "cluster": 6,
+   "sube": 6,
+   "acik_gun": 4032,
+   "birim": 62195313.3174384,
+   "islem": 7036027.0,
+   "gun_islem": 1750.0,
+   "gun_birim": 15425.0,
+   "kategori": 88.6,
+   "birim_islem": 8.84,
+   "pay": 15.9
+  },
+  {
+   "cluster": 8,
+   "sube": 3,
+   "acik_gun": 2016,
+   "birim": 54838062.771855,
+   "islem": 5221210.0,
+   "gun_islem": 2603.0,
+   "gun_birim": 27201.0,
+   "kategori": 91.8,
+   "birim_islem": 10.5,
+   "pay": 14.02
+  },
+  {
+   "cluster": 10,
+   "sube": 6,
+   "acik_gun": 4028,
+   "birim": 45933279.4621258,
+   "islem": 4561473.0,
+   "gun_islem": 1135.0,
+   "gun_birim": 11403.0,
+   "kategori": 81.5,
+   "birim_islem": 10.07,
+   "pay": 11.75
+  },
+  {
+   "cluster": 13,
+   "sube": 4,
+   "acik_gun": 2688,
+   "birim": 38290444.6524911,
+   "islem": 4275724.0,
+   "gun_islem": 1596.0,
+   "gun_birim": 14245.0,
+   "kategori": 88.1,
+   "birim_islem": 8.96,
+   "pay": 9.79
+  },
+  {
+   "cluster": 14,
+   "sube": 4,
+   "acik_gun": 2688,
+   "birim": 76507557.5527958,
+   "islem": 8663198.0,
+   "gun_islem": 3233.0,
+   "gun_birim": 28463.0,
+   "kategori": 91.2,
+   "birim_islem": 8.83,
+   "pay": 19.56
+  },
+  {
+   "cluster": 15,
+   "sube": 5,
+   "acik_gun": 3360,
+   "birim": 25913118.821716,
+   "islem": 3690005.0,
+   "gun_islem": 1103.0,
+   "gun_birim": 7712.0,
+   "kategori": 78.4,
+   "birim_islem": 7.02,
+   "pay": 6.63
+  }
+ ],
+ "ay": [
+  {
+   "ay": "2013-01",
+   "sube": 46,
+   "islem": 2289558.0,
+   "birim": 10327625.0,
+   "gun": 31,
+   "sube_gun_islem": 1658.0
+  },
+  {
+   "ay": "2013-02",
+   "sube": 46,
+   "islem": 2169615.0,
+   "birim": 9658960.0,
+   "gun": 28,
+   "sube_gun_islem": 1684.0
+  },
+  {
+   "ay": "2013-03",
+   "sube": 46,
+   "islem": 2458683.0,
+   "birim": 11428497.0,
+   "gun": 31,
+   "sube_gun_islem": 1724.0
+  },
+  {
+   "ay": "2013-04",
+   "sube": 46,
+   "islem": 2344905.0,
+   "birim": 10993465.0,
+   "gun": 30,
+   "sube_gun_islem": 1699.0
+  },
+  {
+   "ay": "2013-05",
+   "sube": 47,
+   "islem": 2467465.0,
+   "birim": 11597704.0,
+   "gun": 31,
+   "sube_gun_islem": 1703.0
+  },
+  {
+   "ay": "2013-06",
+   "sube": 47,
+   "islem": 2392206.0,
+   "birim": 11689344.0,
+   "gun": 30,
+   "sube_gun_islem": 1697.0
+  },
+  {
+   "ay": "2013-07",
+   "sube": 47,
+   "islem": 2401968.0,
+   "birim": 11257401.0,
+   "gun": 31,
+   "sube_gun_islem": 1675.0
+  },
+  {
+   "ay": "2013-08",
+   "sube": 47,
+   "islem": 2461139.0,
+   "birim": 11737789.0,
+   "gun": 31,
+   "sube_gun_islem": 1689.0
+  },
+  {
+   "ay": "2013-09",
+   "sube": 47,
+   "islem": 2380462.0,
+   "birim": 11792933.0,
+   "gun": 30,
+   "sube_gun_islem": 1688.0
+  },
+  {
+   "ay": "2013-10",
+   "sube": 47,
+   "islem": 2408440.0,
+   "birim": 11775620.0,
+   "gun": 31,
+   "sube_gun_islem": 1653.0
+  },
+  {
+   "ay": "2013-11",
+   "sube": 47,
+   "islem": 2369866.0,
+   "birim": 12356559.0,
+   "gun": 30,
+   "sube_gun_islem": 1681.0
+  },
+  {
+   "ay": "2013-12",
+   "sube": 47,
+   "islem": 2962866.0,
+   "birim": 15803117.0,
+   "gun": 30,
+   "sube_gun_islem": 2101.0
+  },
+  {
+   "ay": "2014-01",
+   "sube": 47,
+   "islem": 2393528.0,
+   "birim": 18911641.0,
+   "gun": 31,
+   "sube_gun_islem": 1695.0
+  },
+  {
+   "ay": "2014-02",
+   "sube": 47,
+   "islem": 2278167.0,
+   "birim": 12038353.0,
+   "gun": 28,
+   "sube_gun_islem": 1731.0
+  },
+  {
+   "ay": "2014-03",
+   "sube": 47,
+   "islem": 2545427.0,
+   "birim": 20365584.0,
+   "gun": 31,
+   "sube_gun_islem": 1747.0
+  },
+  {
+   "ay": "2014-04",
+   "sube": 47,
+   "islem": 2455666.0,
+   "birim": 12861251.0,
+   "gun": 30,
+   "sube_gun_islem": 1763.0
+  },
+  {
+   "ay": "2014-05",
+   "sube": 47,
+   "islem": 2503262.0,
+   "birim": 13379785.0,
+   "gun": 31,
+   "sube_gun_islem": 1752.0
+  },
+  {
+   "ay": "2014-06",
+   "sube": 47,
+   "islem": 2399144.0,
+   "birim": 13319958.0,
+   "gun": 30,
+   "sube_gun_islem": 1702.0
+  },
+  {
+   "ay": "2014-07",
+   "sube": 48,
+   "islem": 2442341.0,
+   "birim": 19421891.0,
+   "gun": 31,
+   "sube_gun_islem": 1667.0
+  },
+  {
+   "ay": "2014-08",
+   "sube": 48,
+   "islem": 2537572.0,
+   "birim": 13885176.0,
+   "gun": 31,
+   "sube_gun_islem": 1738.0
+  },
+  {
+   "ay": "2014-09",
+   "sube": 48,
+   "islem": 2449131.0,
+   "birim": 20022416.0,
+   "gun": 30,
+   "sube_gun_islem": 1713.0
+  },
+  {
+   "ay": "2014-10",
+   "sube": 48,
+   "islem": 2503310.0,
+   "birim": 20396101.0,
+   "gun": 31,
+   "sube_gun_islem": 1682.0
+  },
+  {
+   "ay": "2014-11",
+   "sube": 48,
+   "islem": 2450298.0,
+   "birim": 20531635.0,
+   "gun": 30,
+   "sube_gun_islem": 1702.0
+  },
+  {
+   "ay": "2014-12",
+   "sube": 48,
+   "islem": 3049083.0,
+   "birim": 24340454.0,
+   "gun": 30,
+   "sube_gun_islem": 2117.0
+  },
+  {
+   "ay": "2015-01",
+   "sube": 48,
+   "islem": 2489059.0,
+   "birim": 14896922.0,
+   "gun": 31,
+   "sube_gun_islem": 1727.0
+  },
+  {
+   "ay": "2015-02",
+   "sube": 49,
+   "islem": 2345984.0,
+   "birim": 13742396.0,
+   "gun": 28,
+   "sube_gun_islem": 1725.0
+  },
+  {
+   "ay": "2015-03",
+   "sube": 50,
+   "islem": 2625500.0,
+   "birim": 15598608.0,
+   "gun": 31,
+   "sube_gun_islem": 1717.0
+  },
+  {
+   "ay": "2015-04",
+   "sube": 49,
+   "islem": 2533355.0,
+   "birim": 14955068.0,
+   "gun": 30,
+   "sube_gun_islem": 1723.0
+  },
+  {
+   "ay": "2015-05",
+   "sube": 50,
+   "islem": 2673911.0,
+   "birim": 17730368.0,
+   "gun": 31,
+   "sube_gun_islem": 1757.0
+  },
+  {
+   "ay": "2015-06",
+   "sube": 50,
+   "islem": 2530903.0,
+   "birim": 21615360.0,
+   "gun": 30,
+   "sube_gun_islem": 1687.0
+  },
+  {
+   "ay": "2015-07",
+   "sube": 51,
+   "islem": 2604784.0,
+   "birim": 22209619.0,
+   "gun": 31,
+   "sube_gun_islem": 1673.0
+  },
+  {
+   "ay": "2015-08",
+   "sube": 52,
+   "islem": 2675057.0,
+   "birim": 22963674.0,
+   "gun": 31,
+   "sube_gun_islem": 1680.0
+  },
+  {
+   "ay": "2015-09",
+   "sube": 52,
+   "islem": 2545252.0,
+   "birim": 23240882.0,
+   "gun": 30,
+   "sube_gun_islem": 1632.0
+  },
+  {
+   "ay": "2015-10",
+   "sube": 53,
+   "islem": 2610484.0,
+   "birim": 23878268.0,
+   "gun": 31,
+   "sube_gun_islem": 1597.0
+  },
+  {
+   "ay": "2015-11",
+   "sube": 53,
+   "islem": 2528193.0,
+   "birim": 22804953.0,
+   "gun": 30,
+   "sube_gun_islem": 1590.0
+  },
+  {
+   "ay": "2015-12",
+   "sube": 53,
+   "islem": 3149888.0,
+   "birim": 27243982.0,
+   "gun": 30,
+   "sube_gun_islem": 1981.0
+  },
+  {
+   "ay": "2016-01",
+   "sube": 53,
+   "islem": 2371205.0,
+   "birim": 23977805.0,
+   "gun": 31,
+   "sube_gun_islem": 1490.0
+  },
+  {
+   "ay": "2016-02",
+   "sube": 53,
+   "islem": 2465798.0,
+   "birim": 21947409.0,
+   "gun": 29,
+   "sube_gun_islem": 1604.0
+  },
+  {
+   "ay": "2016-03",
+   "sube": 53,
+   "islem": 2607658.0,
+   "birim": 23131781.0,
+   "gun": 31,
+   "sube_gun_islem": 1589.0
+  },
+  {
+   "ay": "2016-04",
+   "sube": 53,
+   "islem": 2631797.0,
+   "birim": 25963025.0,
+   "gun": 30,
+   "sube_gun_islem": 1655.0
+  },
+  {
+   "ay": "2016-05",
+   "sube": 53,
+   "islem": 2666157.0,
+   "birim": 24779432.0,
+   "gun": 31,
+   "sube_gun_islem": 1623.0
+  },
+  {
+   "ay": "2016-06",
+   "sube": 53,
+   "islem": 2491063.0,
+   "birim": 22209219.0,
+   "gun": 30,
+   "sube_gun_islem": 1567.0
+  },
+  {
+   "ay": "2016-07",
+   "sube": 53,
+   "islem": 2594087.0,
+   "birim": 23462672.0,
+   "gun": 31,
+   "sube_gun_islem": 1579.0
+  },
+  {
+   "ay": "2016-08",
+   "sube": 53,
+   "islem": 2536111.0,
+   "birim": 22452414.0,
+   "gun": 31,
+   "sube_gun_islem": 1569.0
+  },
+  {
+   "ay": "2016-09",
+   "sube": 51,
+   "islem": 2436974.0,
+   "birim": 22417448.0,
+   "gun": 30,
+   "sube_gun_islem": 1593.0
+  },
+  {
+   "ay": "2016-10",
+   "sube": 52,
+   "islem": 2526000.0,
+   "birim": 24030390.0,
+   "gun": 31,
+   "sube_gun_islem": 1593.0
+  },
+  {
+   "ay": "2016-11",
+   "sube": 52,
+   "islem": 2529516.0,
+   "birim": 24642640.0,
+   "gun": 30,
+   "sube_gun_islem": 1626.0
+  },
+  {
+   "ay": "2016-12",
+   "sube": 53,
+   "islem": 3195971.0,
+   "birim": 29640288.0,
+   "gun": 30,
+   "sube_gun_islem": 2013.0
+  },
+  {
+   "ay": "2017-01",
+   "sube": 53,
+   "islem": 2612848.0,
+   "birim": 26328160.0,
+   "gun": 31,
+   "sube_gun_islem": 1642.0
+  },
+  {
+   "ay": "2017-02",
+   "sube": 53,
+   "islem": 2448370.0,
+   "birim": 23250112.0,
+   "gun": 28,
+   "sube_gun_islem": 1650.0
+  },
+  {
+   "ay": "2017-03",
+   "sube": 53,
+   "islem": 2680645.0,
+   "birim": 26704018.0,
+   "gun": 31,
+   "sube_gun_islem": 1632.0
+  },
+  {
+   "ay": "2017-04",
+   "sube": 54,
+   "islem": 2667808.0,
+   "birim": 25895308.0,
+   "gun": 30,
+   "sube_gun_islem": 1666.0
+  },
+  {
+   "ay": "2017-05",
+   "sube": 54,
+   "islem": 2801884.0,
+   "birim": 26911847.0,
+   "gun": 31,
+   "sube_gun_islem": 1674.0
+  },
+  {
+   "ay": "2017-06",
+   "sube": 54,
+   "islem": 2668863.0,
+   "birim": 25682822.0,
+   "gun": 30,
+   "sube_gun_islem": 1647.0
+  },
+  {
+   "ay": "2017-07",
+   "sube": 54,
+   "islem": 2784026.0,
+   "birim": 27011478.0,
+   "gun": 31,
+   "sube_gun_islem": 1663.0
+  },
+  {
+   "ay": "2017-08",
+   "sube": 54,
+   "islem": 1335692.0,
+   "birim": 12433323.0,
+   "gun": 15,
+   "sube_gun_islem": 1649.0
+  }
+ ],
+ "buyume": {
+  "sube": 53,
+  "medyan": 0.7,
+  "ort": 1.3,
+  "artan": 32,
+  "azalan": 21,
+  "en_iyi": [
+   {
+    "sube": 25,
+    "buyume": 13.5,
+    "sehir": "Salinas"
+   },
+   {
+    "sube": 43,
+    "buyume": 11.0,
+    "sehir": "Esmeraldas"
+   },
+   {
+    "sube": 29,
+    "buyume": 9.6,
+    "sehir": "Guayaquil"
+   },
+   {
+    "sube": 42,
+    "buyume": 8.8,
+    "sehir": "Cuenca"
+   },
+   {
+    "sube": 41,
+    "buyume": 7.1,
+    "sehir": "Machala"
+   }
+  ],
+  "en_kotu": [
+   {
+    "sube": 33,
+    "buyume": -7.0,
+    "sehir": "Quevedo"
+   },
+   {
+    "sube": 16,
+    "buyume": -5.5,
+    "sehir": "Santo Domingo"
+   },
+   {
+    "sube": 19,
+    "buyume": -5.5,
+    "sehir": "Guaranda"
+   },
+   {
+    "sube": 24,
+    "buyume": -4.6,
+    "sehir": "Guayaquil"
+   },
+   {
+    "sube": 10,
+    "buyume": -4.4,
+    "sehir": "Quito"
+   }
+  ],
+  "not": "Ayni subelerin ayni 12 aylik pencereleri karsilastirildi (like-for-like); yeni acilan subeler bu hesaba girmez."
+ },
+ "hafta_gunu": [
+  {
+   "gun": "Pazartesi",
+   "islem": 1576.0,
+   "endeks": 95.5
+  },
+  {
+   "gun": "Sali",
+   "islem": 1563.0,
+   "endeks": 94.8
+  },
+  {
+   "gun": "Carsamba",
+   "islem": 1587.0,
+   "endeks": 96.2
+  },
+  {
+   "gun": "Persembe",
+   "islem": 1522.0,
+   "endeks": 92.3
+  },
+  {
+   "gun": "Cuma",
+   "islem": 1629.0,
+   "endeks": 98.8
+  },
+  {
+   "gun": "Cumartesi",
+   "islem": 1890.0,
+   "endeks": 114.5
+  },
+  {
+   "gun": "Pazar",
+   "islem": 1781.0,
+   "endeks": 108.0
+  }
+ ],
+ "ay_endeks": [
+  {
+   "ay": "Ocak",
+   "endeks": 98.0
+  },
+  {
+   "ay": "Subat",
+   "endeks": 98.7
+  },
+  {
+   "ay": "Mart",
+   "endeks": 98.9
+  },
+  {
+   "ay": "Nisan",
+   "endeks": 100.1
+  },
+  {
+   "ay": "Mayis",
+   "endeks": 100.1
+  },
+  {
+   "ay": "Haziran",
+   "endeks": 97.7
+  },
+  {
+   "ay": "Temmuz",
+   "endeks": 97.2
+  },
+  {
+   "ay": "Agustos",
+   "endeks": 98.1
+  },
+  {
+   "ay": "Eylul",
+   "endeks": 97.5
+  },
+  {
+   "ay": "Ekim",
+   "endeks": 96.0
+  },
+  {
+   "ay": "Kasim",
+   "endeks": 97.0
+  },
+  {
+   "ay": "Aralik",
+   "endeks": 120.7
+  }
+ ],
+ "maas_gunu": {
+  "maas": 1671.0,
+  "diger": 1648.0,
+  "endeks": 101.4
+ },
+ "tatil_etkisi": {
+  "tatil": 1850.0,
+  "normal": 1626.0,
+  "endeks": 113.8,
+  "tatil_gun": 3706
+ },
+ "deprem": {
+  "tarih": "2016-04-16",
+  "sube": 53,
+  "ulke_medyan": 5.1,
+  "manabi_esmeraldas": 5.6,
+  "manabi_esmeraldas_sube": 3,
+  "diger": 5.0,
+  "en_cok_artan": [
+   {
+    "sube": 53,
+    "sehir": "Manta",
+    "degisim": 28.7
+   },
+   {
+    "sube": 28,
+    "sehir": "Guayaquil",
+    "degisim": 15.2
+   },
+   {
+    "sube": 32,
+    "sehir": "Guayaquil",
+    "degisim": 15.0
+   },
+   {
+    "sube": 29,
+    "sehir": "Guayaquil",
+    "degisim": 14.6
+   }
+  ],
+  "not": "16 Nisan 2016 Ekvador depremi. Oncesi 28 gun ile sonrasi 14 gun karsilastirildi. Bu bir gozlemdir; depremin etkisini digerlerinden ayiran bir tasarim yoktur."
+ },
+ "kategori": [
+  {
+   "kategori": "GROCERY I",
+   "birim": 158269498.09,
+   "pay": 29.7
+  },
+  {
+   "kategori": "BEVERAGES",
+   "birim": 116171739.0,
+   "pay": 21.8
+  },
+  {
+   "kategori": "PRODUCE",
+   "birim": 81200273.58399,
+   "pay": 15.24
+  },
+  {
+   "kategori": "CLEANING",
+   "birim": 42005043.0,
+   "pay": 7.88
+  },
+  {
+   "kategori": "DAIRY",
+   "birim": 31101147.0,
+   "pay": 5.84
+  },
+  {
+   "kategori": "BREAD/BAKERY",
+   "birim": 18658331.135105,
+   "pay": 3.5
+  },
+  {
+   "kategori": "POULTRY",
+   "birim": 13718077.1789825,
+   "pay": 2.57
+  },
+  {
+   "kategori": "MEATS",
+   "birim": 12654716.1544519,
+   "pay": 2.37
+  },
+  {
+   "kategori": "PERSONAL CARE",
+   "birim": 11213472.0,
+   "pay": 2.1
+  },
+  {
+   "kategori": "DELI",
+   "birim": 10540490.46091,
+   "pay": 1.98
+  },
+  {
+   "kategori": "HOME CARE",
+   "birim": 10306155.0,
+   "pay": 1.93
+  },
+  {
+   "kategori": "FROZEN FOODS",
+   "birim": 6641462.399354,
+   "pay": 1.25
+  },
+  {
+   "kategori": "EGGS",
+   "birim": 6611776.0,
+   "pay": 1.24
+  },
+  {
+   "kategori": "PREPARED FOODS",
+   "birim": 3664166.5043005,
+   "pay": 0.69
+  },
+  {
+   "kategori": "LIQUOR,WINE,BEER",
+   "birim": 3420938.0,
+   "pay": 0.64
+  },
+  {
+   "kategori": "HOME AND KITCHEN I",
+   "birim": 1118626.0,
+   "pay": 0.21
+  },
+  {
+   "kategori": "HOME AND KITCHEN II",
+   "birim": 979930.0,
+   "pay": 0.18
+  },
+  {
+   "kategori": "GROCERY II",
+   "birim": 819689.0,
+   "pay": 0.15
+  },
+  {
+   "kategori": "SEAFOOD",
+   "birim": 801700.8620582,
+   "pay": 0.15
+  },
+  {
+   "kategori": "CELEBRATION",
+   "birim": 497845.0,
+   "pay": 0.09
+  },
+  {
+   "kategori": "LADIESWEAR",
+   "birim": 405752.0,
+   "pay": 0.08
+  },
+  {
+   "kategori": "PLAYERS AND ELECTRONICS",
+   "birim": 374913.0,
+   "pay": 0.07
+  },
+  {
+   "kategori": "LAWN AND GARDEN",
+   "birim": 338908.0,
+   "pay": 0.06
+  },
+  {
+   "kategori": "PET SUPPLIES",
+   "birim": 257519.0,
+   "pay": 0.05
+  },
+  {
+   "kategori": "AUTOMOTIVE",
+   "birim": 250583.0,
+   "pay": 0.05
+  },
+  {
+   "kategori": "MAGAZINES",
+   "birim": 224156.0,
+   "pay": 0.04
+  },
+  {
+   "kategori": "LINGERIE",
+   "birim": 216435.0,
+   "pay": 0.04
+  },
+  {
+   "kategori": "SCHOOL AND OFFICE SUPPLIES",
+   "birim": 198998.0,
+   "pay": 0.04
+  },
+  {
+   "kategori": "BEAUTY",
+   "birim": 182339.0,
+   "pay": 0.03
+  },
+  {
+   "kategori": "HARDWARE",
+   "birim": 45901.0,
+   "pay": 0.01
+  },
+  {
+   "kategori": "HOME APPLIANCES",
+   "birim": 15422.0,
+   "pay": 0.0
+  },
+  {
+   "kategori": "BABY CARE",
+   "birim": 8086.0,
+   "pay": 0.0
+  },
+  {
+   "kategori": "BOOKS",
+   "birim": 6438.0,
+   "pay": 0.0
+  }
+ ],
+ "kategori_sapma": [
+  {
+   "kategori": "GROCERY I",
+   "ulke_pay": 29.7,
+   "min": 20.67,
+   "max": 41.8,
+   "min_sube": 7,
+   "max_sube": 13
+  },
+  {
+   "kategori": "BEVERAGES",
+   "ulke_pay": 21.8,
+   "min": 16.68,
+   "max": 30.22,
+   "min_sube": 14,
+   "max_sube": 43
+  },
+  {
+   "kategori": "PRODUCE",
+   "ulke_pay": 15.24,
+   "min": 2.81,
+   "max": 27.09,
+   "min_sube": 13,
+   "max_sube": 7
+  },
+  {
+   "kategori": "CLEANING",
+   "ulke_pay": 7.88,
+   "min": 5.39,
+   "max": 15.18,
+   "min_sube": 7,
+   "max_sube": 14
+  },
+  {
+   "kategori": "DAIRY",
+   "ulke_pay": 5.84,
+   "min": 2.96,
+   "max": 7.42,
+   "min_sube": 54,
+   "max_sube": 24
+  },
+  {
+   "kategori": "BREAD/BAKERY",
+   "ulke_pay": 3.5,
+   "min": 1.68,
+   "max": 5.84,
+   "min_sube": 10,
+   "max_sube": 18
+  },
+  {
+   "kategori": "POULTRY",
+   "ulke_pay": 2.57,
+   "min": 0.72,
+   "max": 4.56,
+   "min_sube": 54,
+   "max_sube": 51
+  },
+  {
+   "kategori": "MEATS",
+   "ulke_pay": 2.37,
+   "min": 0.67,
+   "max": 7.11,
+   "min_sube": 54,
+   "max_sube": 23
+  }
+ ],
+ "uzmanlasma": [
+  {
+   "sube": 13,
+   "sehir": "Latacunga",
+   "kategori": "GROCERY I",
+   "fazla_puan": 12.1
+  },
+  {
+   "sube": 10,
+   "sehir": "Quito",
+   "kategori": "GROCERY I",
+   "fazla_puan": 11.9
+  },
+  {
+   "sube": 7,
+   "sehir": "Quito",
+   "kategori": "PRODUCE",
+   "fazla_puan": 11.9
+  },
+  {
+   "sube": 32,
+   "sehir": "Guayaquil",
+   "kategori": "GROCERY I",
+   "fazla_puan": 10.0
+  },
+  {
+   "sube": 22,
+   "sehir": "Puyo",
+   "kategori": "GROCERY I",
+   "fazla_puan": 8.6
+  },
+  {
+   "sube": 43,
+   "sehir": "Esmeraldas",
+   "kategori": "BEVERAGES",
+   "fazla_puan": 8.4
+  }
+ ],
+ "bolge_kategori": [
+  {
+   "state": "Azuay",
+   "GROCERY I": 28.83,
+   "BEVERAGES": 20.58,
+   "PRODUCE": 17.67,
+   "CLEANING": 7.79,
+   "DAIRY": 6.03,
+   "BREAD/BAKERY": 4.39
+  },
+  {
+   "state": "Bolivar",
+   "GROCERY I": 37.57,
+   "BEVERAGES": 26.71,
+   "PRODUCE": 4.93,
+   "CLEANING": 10.64,
+   "DAIRY": 3.92,
+   "BREAD/BAKERY": 1.9
+  },
+  {
+   "state": "Chimborazo",
+   "GROCERY I": 36.93,
+   "BEVERAGES": 16.68,
+   "PRODUCE": 4.89,
+   "CLEANING": 15.18,
+   "DAIRY": 5.55,
+   "BREAD/BAKERY": 2.22
+  },
+  {
+   "state": "Cotopaxi",
+   "GROCERY I": 39.73,
+   "BEVERAGES": 22.75,
+   "PRODUCE": 3.69,
+   "CLEANING": 10.98,
+   "DAIRY": 5.14,
+   "BREAD/BAKERY": 2.11
+  },
+  {
+   "state": "El Oro",
+   "GROCERY I": 33.6,
+   "BEVERAGES": 21.65,
+   "PRODUCE": 12.08,
+   "CLEANING": 10.41,
+   "DAIRY": 5.04,
+   "BREAD/BAKERY": 3.32
+  },
+  {
+   "state": "Esmeraldas",
+   "GROCERY I": 32.42,
+   "BEVERAGES": 30.22,
+   "PRODUCE": 7.45,
+   "CLEANING": 9.47,
+   "DAIRY": 4.22,
+   "BREAD/BAKERY": 3.17
+  },
+  {
+   "state": "Guayas",
+   "GROCERY I": 29.01,
+   "BEVERAGES": 22.31,
+   "PRODUCE": 15.14,
+   "CLEANING": 7.61,
+   "DAIRY": 6.19,
+   "BREAD/BAKERY": 4.13
+  },
+  {
+   "state": "Imbabura",
+   "GROCERY I": 36.74,
+   "BEVERAGES": 20.66,
+   "PRODUCE": 8.2,
+   "CLEANING": 11.61,
+   "DAIRY": 4.6,
+   "BREAD/BAKERY": 1.88
+  },
+  {
+   "state": "Loja",
+   "GROCERY I": 29.79,
+   "BEVERAGES": 18.81,
+   "PRODUCE": 17.62,
+   "CLEANING": 8.12,
+   "DAIRY": 6.76,
+   "BREAD/BAKERY": 3.93
+  },
+  {
+   "state": "Los Rios",
+   "GROCERY I": 33.42,
+   "BEVERAGES": 19.29,
+   "PRODUCE": 11.89,
+   "CLEANING": 10.59,
+   "DAIRY": 5.2,
+   "BREAD/BAKERY": 3.29
+  },
+  {
+   "state": "Manabi",
+   "GROCERY I": 31.03,
+   "BEVERAGES": 20.73,
+   "PRODUCE": 15.1,
+   "CLEANING": 10.54,
+   "DAIRY": 4.35,
+   "BREAD/BAKERY": 3.6
+  },
+  {
+   "state": "Pastaza",
+   "GROCERY I": 38.34,
+   "BEVERAGES": 21.01,
+   "PRODUCE": 6.6,
+   "CLEANING": 10.12,
+   "DAIRY": 4.99,
+   "BREAD/BAKERY": 2.21
+  },
+  {
+   "state": "Pichincha",
+   "GROCERY I": 28.35,
+   "BEVERAGES": 21.88,
+   "PRODUCE": 16.92,
+   "CLEANING": 6.95,
+   "DAIRY": 6.04,
+   "BREAD/BAKERY": 3.42
+  },
+  {
+   "state": "Santa Elena",
+   "GROCERY I": 21.86,
+   "BEVERAGES": 26.77,
+   "PRODUCE": 18.32,
+   "CLEANING": 5.59,
+   "DAIRY": 6.68,
+   "BREAD/BAKERY": 3.93
+  },
+  {
+   "state": "Santo Domingo de los Tsachilas",
+   "GROCERY I": 33.15,
+   "BEVERAGES": 20.22,
+   "PRODUCE": 11.67,
+   "CLEANING": 10.71,
+   "DAIRY": 4.79,
+   "BREAD/BAKERY": 3.38
+  },
+  {
+   "state": "Tungurahua",
+   "GROCERY I": 31.04,
+   "BEVERAGES": 20.82,
+   "PRODUCE": 12.91,
+   "CLEANING": 7.86,
+   "DAIRY": 6.01,
+   "BREAD/BAKERY": 3.23
+  }
+ ],
+ "grup": {
+  "yontem": "Ward hiyerarsik kumeleme, 6 standartlastirilmis davranis ozelligi (log gunluk islem, islem basina birim, kategori genisligi, hafta sonu endeksi, tatil endeksi, promosyon yogunlugu)",
+  "silhouette": {
+   "3": 0.284,
+   "4": 0.233,
+   "5": 0.204,
+   "6": 0.197
+  },
+  "secilen_k": 3,
+  "gruplar": [
+   {
+    "grup": 1,
+    "sube": 29,
+    "gun_islem": 1591.0,
+    "birim_islem": 9.87,
+    "kategori": 88.4,
+    "hafta_sonu": 123.5,
+    "tipler": "A:8, B:6, C:2, D:10, E:3",
+    "sehirler": "Ambato, Babahoyo, Cayambe, Cuenca...",
+    "uyeler": [
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     17,
+     19,
+     20,
+     21,
+     27,
+     28,
+     29,
+     31,
+     36,
+     38,
+     39,
+     41,
+     42,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53
+    ]
+   },
+   {
+    "grup": 2,
+    "sube": 7,
+    "gun_islem": 1514.0,
+    "birim_islem": 8.33,
+    "kategori": 88.4,
+    "hafta_sonu": 93.4,
+    "tipler": "B:2, D:5",
+    "sehirler": "Cuenca, Guayaquil, Quito, Santo Domingo",
+    "uyeler": [
+     1,
+     5,
+     7,
+     18,
+     24,
+     34,
+     37
+    ]
+   },
+   {
+    "grup": 3,
+    "sube": 17,
+    "gun_islem": 895.0,
+    "birim_islem": 8.11,
+    "kategori": 76.1,
+    "hafta_sonu": 111.6,
+    "tipler": "C:13, D:3, E:1",
+    "sehirler": "Ambato, El Carmen, Esmeraldas, Guayaquil...",
+    "uyeler": [
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     22,
+     23,
+     25,
+     26,
+     30,
+     32,
+     33,
+     35,
+     40,
+     43,
+     54
+    ]
+   }
+  ]
+ },
+ "kume_uyari": {
+  "tek_subeli_kume": [
+   5,
+   12,
+   16,
+   17
+  ],
+  "iki_subeli_kume": [
+   2,
+   7,
+   9,
+   11
+  ],
+  "not": "Uyesi 3'ten az olan kumelerde sube ici siralama yapilmaz; bu subeler yalnizca davranis grubu icinde degerlendirilir."
+ },
+ "bulgu": [
+  {
+   "sube": 1,
+   "tur": "Hafta sonu",
+   "olcu": "hafta sonu endeksi",
+   "deger": 52.7,
+   "grup": 93.4,
+   "fark": -43.5
+  },
+  {
+   "sube": 34,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 5.22,
+   "grup": 8.33,
+   "fark": -37.4
+  },
+  {
+   "sube": 15,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 6.15,
+   "grup": 8.11,
+   "fark": -24.2
+  },
+  {
+   "sube": 14,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 6.17,
+   "grup": 8.11,
+   "fark": -23.9
+  },
+  {
+   "sube": 15,
+   "tur": "Hafta sonu",
+   "olcu": "hafta sonu endeksi",
+   "deger": 86.6,
+   "grup": 111.6,
+   "fark": -22.4
+  },
+  {
+   "sube": 19,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 7.79,
+   "grup": 9.87,
+   "fark": -21.1
+  },
+  {
+   "sube": 12,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 6.46,
+   "grup": 8.11,
+   "fark": -20.3
+  },
+  {
+   "sube": 50,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 8.08,
+   "grup": 9.87,
+   "fark": -18.1
+  },
+  {
+   "sube": 38,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 8.17,
+   "grup": 9.87,
+   "fark": -17.2
+  },
+  {
+   "sube": 18,
+   "tur": "Acik gun",
+   "olcu": "acik gun orani %",
+   "deger": 83.4,
+   "grup": 99.7,
+   "fark": -16.4
+  },
+  {
+   "sube": 8,
+   "tur": "Hafta sonu",
+   "olcu": "hafta sonu endeksi",
+   "deger": 103.5,
+   "grup": 123.5,
+   "fark": -16.2
+  },
+  {
+   "sube": 1,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 6.99,
+   "grup": 8.33,
+   "fark": -16.1
+  },
+  {
+   "sube": 8,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 8.36,
+   "grup": 9.87,
+   "fark": -15.2
+  },
+  {
+   "sube": 40,
+   "tur": "Hafta sonu",
+   "olcu": "hafta sonu endeksi",
+   "deger": 95.2,
+   "grup": 111.6,
+   "fark": -14.6
+  },
+  {
+   "sube": 2,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 8.44,
+   "grup": 9.87,
+   "fark": -14.4
+  },
+  {
+   "sube": 30,
+   "tur": "Hafta sonu",
+   "olcu": "hafta sonu endeksi",
+   "deger": 96.6,
+   "grup": 111.6,
+   "fark": -13.4
+  },
+  {
+   "sube": 32,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 7.02,
+   "grup": 8.11,
+   "fark": -13.4
+  },
+  {
+   "sube": 11,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 8.57,
+   "grup": 9.87,
+   "fark": -13.1
+  },
+  {
+   "sube": 46,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 8.59,
+   "grup": 9.87,
+   "fark": -13.0
+  },
+  {
+   "sube": 48,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 8.59,
+   "grup": 9.87,
+   "fark": -13.0
+  },
+  {
+   "sube": 2,
+   "tur": "Hafta sonu",
+   "olcu": "hafta sonu endeksi",
+   "deger": 108.2,
+   "grup": 123.5,
+   "fark": -12.4
+  },
+  {
+   "sube": 10,
+   "tur": "Sepet",
+   "olcu": "islem basina birim",
+   "deger": 7.18,
+   "grup": 8.11,
+   "fark": -11.4
+  },
+  {
+   "sube": 32,
+   "tur": "Kategori genisligi",
+   "olcu": "gunde satis goren kategori %",
+   "deger": 67.7,
+   "grup": 76.1,
+   "fark": -11.1
+  },
+  {
+   "sube": 35,
+   "tur": "Kategori genisligi",
+   "olcu": "gunde satis goren kategori %",
+   "deger": 68.2,
+   "grup": 76.1,
+   "fark": -10.4
+  },
+  {
+   "sube": 25,
+   "tur": "Acik gun",
+   "olcu": "acik gun orani %",
+   "deger": 90.2,
+   "grup": 99.7,
+   "fark": -9.5
+  },
+  {
+   "sube": 36,
+   "tur": "Kategori genisligi",
+   "olcu": "gunde satis goren kategori %",
+   "deger": 80.6,
+   "grup": 88.4,
+   "fark": -8.9
+  },
+  {
+   "sube": 17,
+   "tur": "Kategori genisligi",
+   "olcu": "gunde satis goren kategori %",
+   "deger": 81.3,
+   "grup": 88.4,
+   "fark": -8.1
+  }
+ ],
+ "bulgu_ozet": {
+  "toplam": 27,
+  "sube": 22,
+  "tur": {
+   "Acik gun": 2,
+   "Hafta sonu": 6,
+   "Kategori genisligi": 4,
+   "Sepet": 15
+  }
+ },
+ "oncelik": [
+  {
+   "sube": 1,
+   "bulgu": 2,
+   "sehir": "Quito",
+   "tip": "D",
+   "grup": 2,
+   "gun_islem": 1514.0,
+   "turler": "Hafta sonu, Sepet"
+  },
+  {
+   "sube": 2,
+   "bulgu": 2,
+   "sehir": "Quito",
+   "tip": "D",
+   "grup": 1,
+   "gun_islem": 1911.0,
+   "turler": "Hafta sonu, Sepet"
+  },
+  {
+   "sube": 8,
+   "bulgu": 2,
+   "sehir": "Quito",
+   "tip": "D",
+   "grup": 1,
+   "gun_islem": 2741.0,
+   "turler": "Hafta sonu, Sepet"
+  },
+  {
+   "sube": 15,
+   "bulgu": 2,
+   "sehir": "Ibarra",
+   "tip": "C",
+   "grup": 3,
+   "gun_islem": 1320.0,
+   "turler": "Hafta sonu, Sepet"
+  },
+  {
+   "sube": 32,
+   "bulgu": 2,
+   "sehir": "Guayaquil",
+   "tip": "C",
+   "grup": 3,
+   "gun_islem": 621.0,
+   "turler": "Kategori genisligi, Sepet"
+  },
+  {
+   "sube": 10,
+   "bulgu": 1,
+   "sehir": "Quito",
+   "tip": "C",
+   "grup": 3,
+   "gun_islem": 895.0,
+   "turler": "Sepet"
+  },
+  {
+   "sube": 11,
+   "bulgu": 1,
+   "sehir": "Cayambe",
+   "tip": "B",
+   "grup": 1,
+   "gun_islem": 2315.0,
+   "turler": "Sepet"
+  },
+  {
+   "sube": 12,
+   "bulgu": 1,
+   "sehir": "Latacunga",
+   "tip": "C",
+   "grup": 3,
+   "gun_islem": 1203.0,
+   "turler": "Sepet"
+  }
+ ],
+ "hafta_sonu_dusuk": [
+  {
+   "sube": 1,
+   "sehir": "Quito",
+   "tip": "D",
+   "grup": 2,
+   "endeks": 52.7,
+   "gun_islem": 1514.0
+  },
+  {
+   "sube": 15,
+   "sehir": "Ibarra",
+   "tip": "C",
+   "grup": 3,
+   "endeks": 86.6,
+   "gun_islem": 1320.0
+  },
+  {
+   "sube": 24,
+   "sehir": "Guayaquil",
+   "tip": "D",
+   "grup": 2,
+   "endeks": 90.0,
+   "gun_islem": 2175.0
+  },
+  {
+   "sube": 37,
+   "sehir": "Cuenca",
+   "tip": "D",
+   "grup": 2,
+   "endeks": 90.3,
+   "gun_islem": 1447.0
+  },
+  {
+   "sube": 7,
+   "sehir": "Quito",
+   "tip": "D",
+   "grup": 2,
+   "endeks": 93.4,
+   "gun_islem": 1825.0
+  },
+  {
+   "sube": 40,
+   "sehir": "Machala",
+   "tip": "C",
+   "grup": 3,
+   "endeks": 95.2,
+   "gun_islem": 1353.0
+  },
+  {
+   "sube": 30,
+   "sehir": "Guayaquil",
+   "tip": "C",
+   "grup": 3,
+   "endeks": 96.6,
+   "gun_islem": 708.0
+  }
+ ],
+ "hafta_sonu_dagilim": {
+  "medyan": 117.1,
+  "min": 52.7,
+  "max": 149.0,
+  "yuz_altinda": 8
+ },
+ "eksik_kategori": [
+  {
+   "sube": 25,
+   "sehir": "Salinas",
+   "grup": 3,
+   "kategori": "GROCERY I",
+   "sube_pay": 21.86,
+   "grup_pay": 36.55,
+   "fark": 14.69
+  },
+  {
+   "sube": 34,
+   "sehir": "Guayaquil",
+   "grup": 2,
+   "kategori": "PRODUCE",
+   "sube_pay": 6.76,
+   "grup_pay": 21.27,
+   "fark": 14.51
+  },
+  {
+   "sube": 19,
+   "sehir": "Guaranda",
+   "grup": 1,
+   "kategori": "PRODUCE",
+   "sube_pay": 4.93,
+   "grup_pay": 15.48,
+   "fark": 10.55
+  },
+  {
+   "sube": 23,
+   "sehir": "Ambato",
+   "grup": 3,
+   "kategori": "GROCERY I",
+   "sube_pay": 26.77,
+   "grup_pay": 36.55,
+   "fark": 9.79
+  },
+  {
+   "sube": 11,
+   "sehir": "Cayambe",
+   "grup": 1,
+   "kategori": "PRODUCE",
+   "sube_pay": 6.85,
+   "grup_pay": 15.48,
+   "fark": 8.64
+  },
+  {
+   "sube": 20,
+   "sehir": "Quito",
+   "grup": 1,
+   "kategori": "PRODUCE",
+   "sube_pay": 7.01,
+   "grup_pay": 15.48,
+   "fark": 8.47
+  },
+  {
+   "sube": 51,
+   "sehir": "Guayaquil",
+   "grup": 1,
+   "kategori": "GROCERY I",
+   "sube_pay": 22.12,
+   "grup_pay": 30.02,
+   "fark": 7.9
+  },
+  {
+   "sube": 3,
+   "sehir": "Quito",
+   "grup": 1,
+   "kategori": "GROCERY I",
+   "sube_pay": 23.03,
+   "grup_pay": 30.02,
+   "fark": 6.99
+  },
+  {
+   "sube": 9,
+   "sehir": "Quito",
+   "grup": 1,
+   "kategori": "PRODUCE",
+   "sube_pay": 8.74,
+   "grup_pay": 15.48,
+   "fark": 6.74
+  },
+  {
+   "sube": 48,
+   "sehir": "Quito",
+   "grup": 1,
+   "kategori": "PRODUCE",
+   "sube_pay": 8.76,
+   "grup_pay": 15.48,
+   "fark": 6.72
+  },
+  {
+   "sube": 8,
+   "sehir": "Quito",
+   "grup": 1,
+   "kategori": "GROCERY I",
+   "sube_pay": 23.47,
+   "grup_pay": 30.02,
+   "fark": 6.56
+  },
+  {
+   "sube": 49,
+   "sehir": "Quito",
+   "grup": 1,
+   "kategori": "GROCERY I",
+   "sube_pay": 23.56,
+   "grup_pay": 30.02,
+   "fark": 6.46
+  }
+ ],
+ "promosyon": {
+  "ulke_kor": 0.707,
+  "grup_kor": {
+   "1": 0.563,
+   "2": 0.266,
+   "3": 0.558
+  },
+  "medyan": 189.0,
+  "en_yuksek": [
+   {
+    "sube": 53,
+    "promo": 266.0,
+    "islem": 1139.0
+   },
+   {
+    "sube": 44,
+    "promo": 238.2,
+    "islem": 4402.0
+   },
+   {
+    "sube": 45,
+    "promo": 235.5,
+    "islem": 3757.0
+   },
+   {
+    "sube": 47,
+    "promo": 234.9,
+    "islem": 3926.0
+   }
+  ],
+  "en_dusuk": [
+   {
+    "sube": 32,
+    "promo": 115.8,
+    "islem": 621.0
+   },
+   {
+    "sube": 10,
+    "promo": 131.3,
+    "islem": 895.0
+   },
+   {
+    "sube": 30,
+    "promo": 132.3,
+    "islem": 708.0
+   },
+   {
+    "sube": 26,
+    "promo": 133.9,
+    "islem": 553.0
+   }
+  ],
+  "not": "Subeler arasi korelasyon, promosyonun etkisini OLCMEZ; promosyon karari zaten subenin durumuna gore verilmis olabilir (ters nedensellik)."
+ },
+ "oneri": [
+  {
+   "baslik": "Dusuk sepetli subelerde capraz yerlesim denemesi",
+   "kime": "15 subede islem basina birim grup medyaninin %10 altinda",
+   "hipotez": "Tamamlayici kategorilerin yan yana yerlesimi islem basina birim sayisini artirir.",
+   "tasarim": "Es gruptan eslestirilmis sube ciftleri; yarisinda yerlesim degisir, yarisi kontrol. 8 hafta, haftalik olcum.",
+   "metrik": "Islem basina birim (birincil), islem sayisi (koruyucu: dusmemeli)",
+   "uyari": "Fark gozlemseldir; yerlesim disindaki etkenler (musteri profili, rekabet) olculmemistir."
+  },
+  {
+   "baslik": "Hafta sonu endeksi dusuk subelerde calisma saati testi",
+   "kime": "8 subede hafta sonu hafta ici ortalamasinin altinda",
+   "hipotez": "Bu subelerin musteri profili hafta ici agirlikli; hafta sonu saatlerini kisaltip hafta ici aksam saatlerini uzatmak ayni kadroyla daha cok islem getirir.",
+   "tasarim": "Once saat bazli islem verisi toplanmali (bu veri setinde saat yok). Sonra 6 subede 10 hafta kademeli uygulama.",
+   "metrik": "Acik saat basina islem; toplam haftalik islem (dusmemeli)",
+   "uyari": "Saat kirilimi olmadan hangi saatlerin bos oldugu bilinemez; bu oneri once OLCUM onerisidir."
+  },
+  {
+   "baslik": "Es gruba gore eksik kategorilerin raf testi",
+   "kime": "12 sube-kategori ciftinde pay grup medyaninin en az 1,5 puan altinda",
+   "hipotez": "Eksik pay talep yoklugundan degil, raf alani veya tedarik tercihinden kaynaklaniyor.",
+   "tasarim": "Her cift icin 12 hafta raf genisletme; ayni gruptan 2 kontrol sube.",
+   "metrik": "Kategori payi ve kategori birim satisi; toplam sube hacmi (yamyamlik kontrolu)",
+   "uyari": "Dusuk pay gercek bir yerel talep farki da olabilir; test bunu ayirt etmek icindir."
+  },
+  {
+   "baslik": "Planli kapanislarin takvime cekilmesi",
+   "kime": "6 subede 5 gunden uzun kapanis blogu (en uzunu 110 gun)",
+   "hipotez": "Uzun kapanislar yilin dusuk endeksli aylarina alinirsa kayip islem azalir.",
+   "tasarim": "Gecmis kapanislarin ay endeksiyle yeniden hesabi; sonraki tadilatlarin planlanmasi.",
+   "metrik": "Kapanis gunlerinin ay endeksi agirlikli toplami",
+   "uyari": "Tadilat takvimi operasyonel kisitlara bagli olabilir; endeks tek basina karar vermez."
+  },
+  {
+   "baslik": "Trafik olcumunun kurulmasi",
+   "kime": "54 subenin tamami",
+   "hipotez": "Donusum orani (islem/ziyaretci) olmadan dusuk islemin nedeni -az ziyaretci mi, dusuk donusum mu- ayirt edilemez.",
+   "tasarim": "Kapi sayaci pilotu: her davranis grubundan 3 sube, 3 ay.",
+   "metrik": "Ziyaretci, donusum orani, saat bazli dagilim",
+   "uyari": "Bu bir analiz sonucu degil, bu raporun en buyuk olcum boslugudur."
+  }
+ ]
+}

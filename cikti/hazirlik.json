@@ -1,0 +1,154 @@
+{
+ "ham": {
+  "train_satir": 3000888,
+  "sube": 54,
+  "kategori": 33,
+  "gun": 1684,
+  "ilk": "2013-01-01",
+  "son": "2017-08-15"
+ },
+ "miktar_kaniti": {
+  "tartili": {
+   "MEATS": 99.9,
+   "POULTRY": 99.9,
+   "PRODUCE": 80.3,
+   "DELI": 69.4,
+   "PREPARED FOODS": 57.6,
+   "SEAFOOD": 55.9,
+   "FROZEN FOODS": 50.7,
+   "BREAD/BAKERY": 47.2,
+   "GROCERY I": 16.5
+  },
+  "paketli_sifir": 24,
+  "kategori": 33
+ },
+ "sube_gun_ham": 90936,
+ "acilis": {
+  "oncesi_atilan_sube_gun": 6729,
+  "gec_acilan": {
+   "36": "2013-05-09",
+   "53": "2014-05-29",
+   "20": "2015-02-13",
+   "29": "2015-03-20",
+   "21": "2015-07-24",
+   "42": "2015-08-21",
+   "22": "2015-10-09",
+   "52": "2017-04-20"
+  },
+  "kalan_sube_gun": 84207
+ },
+ "kapali": {
+  "adet": 601,
+  "oran": 0.71,
+  "sube": 53,
+  "yil": {
+   "2013": 23,
+   "2014": 184,
+   "2015": 108,
+   "2016": 234,
+   "2017": 52
+  },
+  "en_cok_gun": {
+   "2016-01-01": 52,
+   "2017-01-01": 52,
+   "2015-01-01": 47,
+   "2014-01-01": 45,
+   "2016-08-22": 2,
+   "2016-08-23": 2
+  },
+  "ocak1_disi": 405
+ },
+ "takvim_disi_gun": [
+  "2013-12-25",
+  "2014-12-25",
+  "2015-12-25",
+  "2016-12-25"
+ ],
+ "islem": {
+  "acik_sube_gun": 83606,
+  "islem_kaydi_olan": 83488,
+  "eksik": 118,
+  "eksik_oran": 0.14,
+  "eksik_yil": {
+   "2013": 4,
+   "2014": 2,
+   "2016": 112
+  }
+ },
+ "magaza": {
+  "sube": 54,
+  "sehir": 22,
+  "eyalet": 16,
+  "tip": {
+   "A": 9,
+   "B": 8,
+   "C": 15,
+   "D": 18,
+   "E": 4
+  },
+  "kume": 17,
+  "kume_buyukluk": {
+   "1": 3,
+   "2": 2,
+   "3": 7,
+   "4": 3,
+   "5": 1,
+   "6": 6,
+   "7": 2,
+   "8": 3,
+   "9": 2,
+   "10": 6,
+   "11": 3,
+   "12": 1,
+   "13": 4,
+   "14": 4,
+   "15": 5,
+   "16": 1,
+   "17": 1
+  },
+  "tek_subeli_kume": [
+   5,
+   12,
+   16,
+   17
+  ],
+  "sehir_sube": {
+   "Quito": 18,
+   "Guayaquil": 8,
+   "Santo Domingo": 3,
+   "Cuenca": 3,
+   "Latacunga": 2,
+   "Ambato": 2,
+   "Machala": 2,
+   "Manta": 2
+  }
+ },
+ "tatil": {
+  "tasinmis_dusulen": 12,
+  "telafi_is_gunu": 5,
+  "ulusal_gun": 155,
+  "bolgesel_eyalet": 4,
+  "yerel_sehir": 19,
+  "acik_gunde_tatil_orani": 8.07
+ },
+ "petrol": {
+  "ham_satir": 1218,
+  "eksik_ham": 43,
+  "min": 26.19,
+  "max": 110.62
+ },
+ "pencere": {
+  "bas": "2015-10-10",
+  "son": "2017-08-15",
+  "takvim_gun": 676,
+  "sube": 53,
+  "disarida": {
+   "52": {
+    "acilis": "2017-04-20",
+    "acik_gun": 118
+   }
+  },
+  "en_az_acik_gun": 562,
+  "gerekce": "tum subelerin (52 haric) acik oldugu en genis aralik"
+ }
+}
