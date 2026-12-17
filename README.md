@@ -11,6 +11,19 @@ analizi. Ana teslimat tek dosyalık, çevrimdışı çalışan bir HTML rapordur
 | Hacim | 3 000 888 ham satır · 83 606 açık şube-gün · 54 şube · 16 eyalet · 33 kategori |
 | Çalıştırma | `python -P kod/01_incele.py veri` … `python -P kod/07_rapor.py` |
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | 54 şubeli bir market zincirinde hangi şubenin gerçekten iyi, hangisinin zayıf olduğunu adil biçimde karşılaştırmak. |
+| **Yaklaşım** | Ekvador'daki zincirin 4,6 yıllık 3 milyon satırlık satış kaydında önce ölçüm sorusunu çözdüm, sonra şubeleri açık gün başına ve ortak bir zaman penceresinde, eş gruplar içinde karşılaştırdım. |
+| **Bulgu** | Veri setindeki “satış” alanı para değil miktar; bu yüzden beş KPI hesaplanamıyor. Toplam hacimle yapılan sıralama ile açık gün başına sıralama arasında 15 sıraya varan fark var. |
+| **Önerilen aksiyon** | Şubeleri açık gün başına ve eş grup içinde karşılaştırmak; düşük sepetli 15 şubede çapraz yerleşim, eksik kategorili 12 şube-kategori çiftinde raf testi gibi beş öneriyi kontrol gruplu deney olarak uygulamak. |
+
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/sube-ve-magaza-lokasyon-performansi](https://ozgurnurettinozturk.com/sube-ve-magaza-lokasyon-performansi)
+<!-- /ozet -->
+
 ## Çalıştırma
 
 Önce veriyi indir ([VERI.md](VERI.md)), sonra proje kökünden sırayla:
