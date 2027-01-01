@@ -21,7 +21,7 @@ analizi. Ana teslimat tek dosyalık, çevrimdışı çalışan bir HTML rapordur
 | **Bulgu** | Veri setindeki “satış” alanı para değil miktar; bu yüzden beş KPI hesaplanamıyor. Toplam hacimle yapılan sıralama ile açık gün başına sıralama arasında 15 sıraya varan fark var. |
 | **Önerilen aksiyon** | Şubeleri açık gün başına ve eş grup içinde karşılaştırmak; düşük sepetli 15 şubede çapraz yerleşim, eksik kategorili 12 şube-kategori çiftinde raf testi gibi beş öneriyi kontrol gruplu deney olarak uygulamak. |
 
-Ayrıntılı anlatım: [ozgurnurettinozturk.com/sube-ve-magaza-lokasyon-performansi](https://ozgurnurettinozturk.com/projeler/sube-ve-magaza-lokasyon-performansi)
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/projeler/sube-ve-magaza-lokasyon-performansi](https://ozgurnurettinozturk.com/projeler/sube-ve-magaza-lokasyon-performansi)
 <!-- /ozet -->
 
 ## Çalıştırma
